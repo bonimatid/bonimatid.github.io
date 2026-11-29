@@ -115,7 +115,7 @@ section{padding:120px 0;position:relative}
 .portrait .frame img{width:100%;height:100%;object-fit:cover;position:relative;z-index:1}
 .monogram{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);color:rgba(168,116,106,.55);font-size:7rem;font-weight:300}
 .monogram small{display:block;font-family:var(--sans);font-size:.85rem;color:var(--rose-deep);letter-spacing:.1em;text-align:center;margin-top:-10px}
-.portrait .badge{position:absolute;left:-30px;bottom:40px;z-index:2;background:var(--ink);color:#fff;border-radius:18px;padding:22px 26px;max-width:240px;line-height:1.4;box-shadow:var(--shadow)}
+.portrait .badge{position:absolute;left:-30px;bottom:-28px;z-index:2;background:var(--ink);color:#fff;border-radius:18px;padding:22px 26px;max-width:240px;line-height:1.4;box-shadow:var(--shadow)}
 .portrait .badge b{font-family:var(--serif);font-weight:400;font-size:1.3rem;color:var(--blush);display:block;margin-bottom:4px}
 .about p{color:var(--ink-2);margin-bottom:18px}
 .creds{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:34px 0 38px}
@@ -124,6 +124,10 @@ section{padding:120px 0;position:relative}
 .cred b{display:block}
 .quote{font-family:var(--serif);font-size:1.45rem;line-height:1.5;color:var(--ink);border-right:2px solid var(--blush);padding-right:22px;margin:30px 0}
 
+img.circ{position:absolute!important;left:9%;top:50%;width:82%!important;height:auto!important;aspect-ratio:1;transform:translateY(-50%);border-radius:50%;object-fit:cover;box-shadow:0 0 0 10px rgba(255,255,255,.55),0 0 0 11px rgba(168,116,106,.35),0 30px 50px -24px rgba(90,50,40,.55)}
+.frame:has(img) .monogram,.photo:has(img) .monogram{display:none}
+.doc:hover .photo img.circ{transform:translateY(-50%) scale(1.04)}
+.doc .photo img.circ{top:54%}
 /* treatments */
 .treat{background:#fff}
 .treat-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:60px;flex-wrap:wrap}
@@ -295,6 +299,7 @@ footer a:hover{color:var(--blush)}
   .about .wrap{gap:60px}
   .portrait{max-width:420px;margin:0 auto;width:100%}
   .portrait .badge{left:-6px}
+  .portrait img.circ{top:44%}
   .why-grid{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr 1fr;gap:44px 0}.steps::before{display:none}
   .contact .cbox{margin:0 16px;border-radius:24px}
@@ -407,7 +412,7 @@ footer a:hover{color:var(--blush)}
     <div class="portrait rv">
       <div class="frame">
         <div class="monogram">י״ל</div>
-        <img src="img/team/yonatan.jpg" alt="ד״ר יונתן לימור" onerror="this.remove()">
+        <img class="circ" src="img/team/yonatan.webp" alt="ד״ר יונתן לימור" onerror="this.remove()">
       </div>
       <div class="badge"><b>ד״ר יונתן לימור</b>מייסד ומנהל רפואי של הקליניקה</div>
     </div>
@@ -512,7 +517,7 @@ footer a:hover{color:var(--blush)}
     <p class="lead rv d2">צוות רופאים מקצועי, קשוב ומסור, שפועל לפי הסטנדרטים והגישה של ד״ר לימור.</p>
     <div class="team-grid">
       <div class="doc lead-doc rv">
-        <div class="photo"><div class="monogram">י״ל</div><img src="img/team/yonatan.jpg" alt="ד״ר יונתן לימור" loading="lazy" onerror="this.remove()"></div>
+        <div class="photo"><div class="monogram">י״ל</div><img class="circ" src="img/team/yonatan.webp" alt="ד״ר יונתן לימור" loading="lazy" onerror="this.remove()"></div>
         <h3>ד״ר יונתן לימור</h3><div class="role">מייסד ומנהל רפואי</div>
       </div>
       <div class="doc rv d1">
