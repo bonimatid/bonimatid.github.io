@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ד״ר יונתן לימור | קליניקה לרפואה אסתטית בתל אביב</title>
+<meta name="description" content="קליניקה לרפואה אסתטית של ד״ר יונתן לימור בתל אביב — עיצוב שפתיים בשיטת Flat Lips, עיצוב פנים, בוטוקס, סקין בוסטר ועוד. תוצאות טבעיות ועדינות. לתיאום שיחת ייעוץ: 054-8682445">
+<meta name="theme-color" content="#f3d0cb">
+<meta property="og:title" content="ד״ר יונתן לימור | קליניקה לרפואה אסתטית">
+<meta property="og:description" content="עיצוב שפתיים, עיצוב פנים ובוטוקס — תוצאות טבעיות, עדינות ומדויקות.">
+<meta property="og:image" content="img/hero.webp">
+<link rel="icon" href="img/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700&family=Frank+Ruhl+Libre:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blush:#f3d0cb;
+  --blush-2:#ecd1cb;
+  --blush-soft:#f9e8e4;
+  --cream:#fdf8f6;
+  --rose:#c9958a;
+  --rose-deep:#a8746a;
+  --ink:#2e2826;
+  --ink-2:#575756;
+  --muted:#8a817e;
+  --line:#ead9d4;
+  --white:#fff;
+  --serif:'Frank Ruhl Libre',serif;
+  --sans:'Assistant',system-ui,sans-serif;
+  --latin:'Cormorant Garamond',serif;
+  --radius:22px;
+  --shadow:0 24px 60px -28px rgba(120,70,60,.35);
+  --wrap:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);font-size:18px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.latin{font-family:var(--latin);letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;color:var(--rose-deep)}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:.95rem;font-weight:600;color:var(--rose-deep);letter-spacing:.04em}
+.eyebrow::before{content:"";width:34px;height:1px;background:currentColor}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,4vw,3.1rem);margin:.35em 0 .4em}
+h2 em,h1 em{font-style:normal;color:var(--rose-deep)}
+.lead{color:var(--ink-2);font-size:1.12rem;max-width:620px}
+section{padding:120px 0;position:relative}
+.center{text-align:center}.center .lead{margin-inline:auto}.center .eyebrow::after{content:"";width:34px;height:1px;background:currentColor}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 30px;border-radius:999px;font-weight:600;font-size:1rem;transition:.35s cubic-bezier(.2,.7,.2,1);white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--rose-deep);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{border:1px solid var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.btn-blush{background:var(--blush);color:var(--ink)}
+.btn-blush:hover{background:#fff;transform:translateY(-2px)}
+
+/* header */
+.hdr{position:fixed;inset:0 0 auto;z-index:50;transition:.4s}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;gap:24px}
+.hdr.scrolled{background:rgba(253,248,246,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.logo img{height:46px;width:auto}
+.nav{display:flex;gap:32px;font-weight:500;font-size:1rem}
+.nav a{position:relative;padding:6px 0;color:var(--ink-2);transition:color .3s}
+.nav a::after{content:"";position:absolute;bottom:0;right:0;width:0;height:1px;background:var(--rose-deep);transition:width .35s}
+.nav a:hover{color:var(--ink)}.nav a:hover::after{width:100%}
+.hdr-cta{display:flex;gap:12px;align-items:center}
+.hdr .btn{padding:12px 22px;font-size:.95rem}
+.phone-link{font-weight:600;direction:ltr;display:flex;align-items:center;gap:8px;color:var(--ink-2)}
+.burger{display:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);align-items:center;justify-content:center}
+.burger span{display:block;width:18px;height:1.5px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;inset:0;background:inherit;transform:translateY(-6px)}
+.burger span::after{transform:translateY(6px)}
+
+/* hero */
+.hero{min-height:100vh;padding:140px 0 90px;background:
+  radial-gradient(1200px 600px at 100% 0%,var(--blush-soft),transparent 60%),
+  radial-gradient(900px 700px at 0% 100%,#f6dfda,transparent 55%),var(--cream);display:flex;align-items:center;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.hero h1{font-size:clamp(2.8rem,6.2vw,5.4rem);margin:22px 0 24px;font-weight:300}
+.hero h1 strong{font-weight:500;display:block}
+.hero .lead{font-size:1.2rem;margin-bottom:38px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-trust{display:flex;gap:34px;margin-top:56px;padding-top:30px;border-top:1px solid var(--line);flex-wrap:wrap}
+.hero-trust div{font-size:.92rem;color:var(--muted);line-height:1.4}
+.hero-trust b{display:block;font-family:var(--serif);font-weight:500;font-size:1.25rem;color:var(--ink);margin-bottom:2px}
+.hero-visual{position:relative;justify-self:center;width:100%;max-width:500px}
+.arch{border-radius:999px 999px 26px 26px;overflow:hidden;aspect-ratio:4/5.3;background:var(--blush);position:relative}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:35% center;filter:grayscale(1) contrast(1.02);mix-blend-mode:multiply}
+.hero-visual .ring{position:absolute;inset:-22px -22px auto auto;width:100%;aspect-ratio:4/5.3;border:1px solid var(--rose);border-radius:999px 999px 26px 26px;z-index:-1}
+.float-card{position:absolute;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-radius:18px;padding:16px 20px;box-shadow:var(--shadow);display:flex;gap:14px;align-items:center;font-size:.92rem;line-height:1.35}
+.float-card .ic{width:44px;height:44px;border-radius:50%;background:var(--blush);display:grid;place-items:center;flex:none}
+.float-card .ic svg{width:20px;height:20px;color:var(--rose-deep)}
+.float-card b{display:block;font-size:1rem}
+.fc-1{bottom:70px;right:-40px}
+.fc-2{top:90px;left:-46px}
+.stars{color:#c9958a;letter-spacing:2px;font-size:.9rem}
+
+/* marquee */
+.marquee{background:var(--ink);color:var(--blush);padding:22px 0;overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;gap:48px;animation:mq 38s linear infinite;font-family:var(--serif);font-size:1.35rem;font-weight:300}
+.marquee span{display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"✦";font-size:.8rem;opacity:.7}
+@keyframes mq{to{transform:translateX(50%)}}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:90px;align-items:center}
+.portrait{position:relative}
+.portrait .frame{border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5;background:linear-gradient(160deg,var(--blush-soft),var(--blush));position:relative}
+.portrait .frame img{width:100%;height:100%;object-fit:cover;position:relative;z-index:1}
+.monogram{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);color:rgba(168,116,106,.55);font-size:7rem;font-weight:300}
+.monogram small{display:block;font-family:var(--sans);font-size:.85rem;color:var(--rose-deep);letter-spacing:.1em;text-align:center;margin-top:-10px}
+.portrait .badge{position:absolute;left:-30px;bottom:40px;z-index:2;background:var(--ink);color:#fff;border-radius:18px;padding:22px 26px;max-width:240px;line-height:1.4;box-shadow:var(--shadow)}
+.portrait .badge b{font-family:var(--serif);font-weight:400;font-size:1.3rem;color:var(--blush);display:block;margin-bottom:4px}
+.about p{color:var(--ink-2);margin-bottom:18px}
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:34px 0 38px}
+.cred{display:flex;gap:14px;align-items:flex-start;padding:18px;border:1px solid var(--line);border-radius:16px;background:#fff;font-size:.95rem;line-height:1.45}
+.cred svg{width:22px;height:22px;color:var(--rose-deep);flex:none;margin-top:2px}
+.cred b{display:block}
+.quote{font-family:var(--serif);font-size:1.45rem;line-height:1.5;color:var(--ink);border-right:2px solid var(--blush);padding-right:22px;margin:30px 0}
+
+/* treatments */
+.treat{background:#fff}
+.treat-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:60px;flex-wrap:wrap}
+.tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.tcard{position:relative;border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px 28px;background:var(--cream);transition:.45s cubic-bezier(.2,.7,.2,1);overflow:hidden;display:flex;flex-direction:column;min-height:250px}
+.tcard::before{content:"";position:absolute;inset:auto 0 0 0;height:0;background:var(--blush);transition:height .5s cubic-bezier(.2,.7,.2,1);z-index:0}
+.tcard>*{position:relative;z-index:1}
+.tcard:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
+.tcard:hover::before{height:100%}
+.tnum{font-family:var(--latin);font-size:1rem;color:var(--rose-deep);letter-spacing:.1em}
+.tcard h3{font-size:1.45rem;margin:18px 0 10px;font-weight:500}
+.tcard p{font-size:.97rem;color:var(--ink-2);line-height:1.6;flex:1}
+.tcard .more{margin-top:18px;font-weight:600;font-size:.92rem;display:inline-flex;gap:8px;align-items:center;color:var(--ink)}
+.tcard .more svg{width:16px;height:16px;transition:transform .3s}
+.tcard:hover .more svg{transform:translateX(-5px)}
+.tcard.feature{grid-column:span 2;grid-row:span 2;background:var(--ink);color:#fff;border:0;padding:44px 40px;justify-content:flex-end;min-height:520px}
+.tcard.feature::before{display:none}
+.tcard.feature .bg{position:absolute;inset:0;z-index:0}
+.tcard.feature .bg img{width:100%;height:100%;object-fit:cover;opacity:.55;transition:transform 1.2s}
+.tcard.feature:hover .bg img{transform:scale(1.05)}
+.tcard.feature .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(46,40,38,.95) 10%,rgba(46,40,38,.15) 70%)}
+.tcard.feature h3{font-size:2.3rem;font-weight:400}
+.tcard.feature p{color:rgba(255,255,255,.82);font-size:1.05rem;max-width:420px}
+.tcard.feature .tnum,.tcard.feature .more{color:var(--blush)}
+.pill{display:inline-block;background:var(--blush);color:var(--ink);font-size:.82rem;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:auto;align-self:flex-start}
+
+.tcta{grid-column:span 3;border-radius:var(--radius);background:var(--blush);padding:36px 40px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.tcta h3{font-size:1.8rem;margin-bottom:8px}
+.tcta p{color:var(--ink-2);max-width:480px;font-size:1rem}
+/* why */
+.why{background:var(--blush-soft)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:64px}
+.why-item{background:#fff;border-radius:var(--radius);padding:44px 36px;text-align:center;position:relative}
+.why-item .num{font-family:var(--latin);font-size:4.4rem;line-height:1;color:var(--blush);font-weight:400}
+.why-item h3{font-size:1.7rem;margin:6px 0 14px}
+.why-item p{color:var(--ink-2);font-size:1rem}
+
+/* gallery */
+.gal-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:50px;flex-wrap:wrap}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{padding:10px 20px;border-radius:999px;border:1px solid var(--line);font-size:.95rem;font-weight:500;background:#fff;transition:.3s}
+.filters button.on,.filters button:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.ggrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gitem{border-radius:18px;overflow:hidden;position:relative;aspect-ratio:1;cursor:zoom-in;background:var(--blush-soft);transition:opacity .4s,transform .4s}
+.gitem img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.gitem:hover img{transform:scale(1.06)}
+.gitem figcaption{position:absolute;bottom:12px;right:12px;background:rgba(255,255,255,.92);border-radius:999px;padding:6px 14px;font-size:.82rem;font-weight:600}
+.gitem.hide{display:none}
+.ba-note{margin-top:22px;font-size:.85rem;color:var(--muted);text-align:center}
+.lightbox{position:fixed;inset:0;background:rgba(30,25,24,.92);z-index:100;display:none;align-items:center;justify-content:center;padding:24px}
+.lightbox.open{display:flex}
+.lightbox img{max-height:88vh;max-width:min(88vw,900px);border-radius:16px}
+.lightbox button{position:absolute;top:20px;left:20px;width:48px;height:48px;border-radius:50%;background:#fff;font-size:1.4rem}
+
+/* team */
+.team{background:#fff}
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:64px}
+.doc{text-align:center}
+.doc .photo{border-radius:999px 999px 20px 20px;overflow:hidden;aspect-ratio:3/4;background:linear-gradient(170deg,var(--blush-soft),var(--blush));position:relative;margin-bottom:22px;transition:.5s}
+.doc .photo img{width:100%;height:100%;object-fit:cover;position:relative;z-index:1;transition:transform .9s}
+.doc:hover .photo img{transform:scale(1.05)}
+.doc .photo .monogram{font-size:4.2rem}
+.doc h3{font-size:1.5rem;font-weight:500}
+.doc .role{color:var(--rose-deep);font-size:.95rem;font-weight:600;margin-top:2px}
+.doc.lead-doc .photo{box-shadow:0 0 0 1px var(--rose),0 0 0 8px #fff,0 0 0 9px var(--line)}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:70px;position:relative}
+.steps::before{content:"";position:absolute;top:34px;right:12%;left:12%;height:1px;background:repeating-linear-gradient(90deg,var(--rose) 0 6px,transparent 6px 12px)}
+.step{text-align:center;padding:0 18px;position:relative}
+.step .dot{width:68px;height:68px;border-radius:50%;background:#fff;border:1px solid var(--rose);display:grid;place-items:center;margin:0 auto 24px;font-family:var(--latin);font-size:1.5rem;color:var(--rose-deep);position:relative;z-index:1;transition:.4s}
+.step:hover .dot{background:var(--ink);color:var(--blush);border-color:var(--ink)}
+.step h3{font-size:1.35rem;margin-bottom:8px;font-weight:500}
+.step p{font-size:.97rem;color:var(--ink-2)}
+
+/* testimonials */
+.testi{background:var(--ink);color:#fff;overflow:hidden}
+.testi h2{color:#fff}.testi .eyebrow{color:var(--blush)}
+.testi .lead{color:rgba(255,255,255,.7)}
+.t-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:56px}
+.t-nav{display:flex;gap:10px}
+.t-nav button{width:54px;height:54px;border-radius:50%;border:1px solid rgba(255,255,255,.25);display:grid;place-items:center;transition:.3s}
+.t-nav button:hover{background:var(--blush);color:var(--ink);border-color:var(--blush)}
+.t-nav svg{width:20px;height:20px}
+.t-track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}
+.t-track::-webkit-scrollbar{display:none}
+.tq{flex:0 0 calc((100% - 44px)/3);scroll-snap-align:start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:38px 34px;display:flex;flex-direction:column}
+.tq .mark{font-family:var(--latin);font-size:4.5rem;line-height:.6;color:var(--blush);height:34px}
+.tq p{font-size:1.05rem;line-height:1.75;color:rgba(255,255,255,.88);flex:1;margin:12px 0 26px}
+.tq .who{display:flex;align-items:center;gap:14px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1)}
+.tq .av{width:44px;height:44px;border-radius:50%;background:var(--blush);color:var(--ink);display:grid;place-items:center;font-family:var(--serif);font-size:1.1rem}
+.tq .who b{display:block;font-weight:600}
+
+/* contact */
+.contact .cbox{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:30px;overflow:hidden;box-shadow:var(--shadow);padding:0}
+.c-info{background:var(--blush);padding:64px 56px;position:relative;overflow:hidden}
+.c-info::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;border:1px solid rgba(168,116,106,.3);left:-180px;bottom:-200px}
+.c-info h2{margin-top:10px}
+.c-list{list-style:none;margin:36px 0;display:grid;gap:22px;position:relative;z-index:1}
+.c-list li{display:flex;gap:16px;align-items:center}
+.c-list .ic{width:50px;height:50px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
+.c-list .ic svg{width:20px;height:20px;color:var(--rose-deep)}
+.c-list small{display:block;color:var(--ink-2);font-size:.85rem}
+.c-list b{font-weight:600;font-size:1.05rem}
+.socials{display:flex;gap:10px;position:relative;z-index:1}
+.socials a{width:46px;height:46px;border-radius:50%;border:1px solid var(--ink);display:grid;place-items:center;transition:.3s}
+.socials a:hover{background:var(--ink);color:#fff}
+.socials svg{width:18px;height:18px}
+.c-form{background:#fff;padding:64px 56px}
+.c-form h3{font-size:1.9rem;margin-bottom:6px}
+.c-form > p{color:var(--muted);margin-bottom:30px;font-size:.98rem}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:.88rem;font-weight:600;margin-bottom:6px;color:var(--ink-2)}
+.field input,.field select,.field textarea{width:100%;padding:15px 18px;border:1px solid var(--line);border-radius:14px;font:inherit;font-size:1rem;background:var(--cream);color:var(--ink);transition:.3s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--rose);background:#fff;box-shadow:0 0 0 4px var(--blush-soft)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.consent{display:flex;gap:10px;font-size:.85rem;color:var(--muted);margin:8px 0 22px;line-height:1.5}
+.consent input{margin-top:4px;accent-color:var(--rose-deep)}
+.c-form .btn{width:100%;justify-content:center}
+.map{margin-top:28px;box-shadow:none;border-radius:var(--radius);overflow:hidden;height:340px;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(.6) sepia(.15)}
+
+/* footer */
+footer{background:#221e1c;color:rgba(255,255,255,.65);padding:80px 0 30px;font-size:.95rem}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.08)}
+footer h4{color:#fff;font-family:var(--serif);font-weight:400;font-size:1.2rem;margin-bottom:18px}
+footer ul{list-style:none;display:grid;gap:9px}
+footer a:hover{color:var(--blush)}
+.f-logo img{height:52px;margin-bottom:18px;filter:brightness(1.4)}
+.f-bottom{display:flex;justify-content:space-between;gap:20px;padding-top:26px;font-size:.85rem;flex-wrap:wrap}
+
+/* floating */
+.wa-float{position:fixed;left:24px;bottom:24px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.6);transition:.3s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px}
+.wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:pulse 2.2s infinite}
+@keyframes pulse{to{transform:scale(1.6);opacity:0}}
+.mbar{display:none}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.marquee .track{animation:none}html{scroll-behavior:auto}}
+
+/* mobile menu */
+.mmenu{position:fixed;inset:0;background:var(--cream);z-index:80;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;font-family:var(--serif);font-size:1.8rem;transform:translateY(-100%);transition:transform .55s cubic-bezier(.7,0,.2,1)}
+.mmenu.open{transform:none}
+.mmenu .close{position:absolute;top:22px;left:22px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);font-size:1.4rem}
+
+/* responsive */
+@media (max-width:1080px){
+  .nav,.phone-link{display:none}.burger{display:flex}
+  .tgrid{grid-template-columns:repeat(2,1fr)}
+  .ggrid{grid-template-columns:repeat(3,1fr)}
+  .team-grid{grid-template-columns:repeat(2,1fr)}
+  .tcta{grid-column:span 2;flex-direction:column;align-items:flex-start}
+  .tq{flex-basis:calc((100% - 22px)/2)}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  body{font-size:17px}
+  section{padding:84px 0}
+  .hero{padding:120px 0 70px;min-height:auto}
+  .hero .wrap,.about .wrap,.contact .cbox{grid-template-columns:1fr}
+  .hero .wrap{gap:56px}
+  .hero-visual{max-width:380px;order:-1}
+  .fc-1{right:-8px;bottom:30px}.fc-2{left:-8px;top:40px}
+  .about .wrap{gap:60px}
+  .portrait{max-width:420px;margin:0 auto;width:100%}
+  .portrait .badge{left:-6px}
+  .why-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr;gap:44px 0}.steps::before{display:none}
+  .contact .cbox{margin:0 16px;border-radius:24px}
+  .c-info,.c-form{padding:48px 28px}
+  .hdr .btn{display:none}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;inset-inline:0;z-index:60;background:#fff;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px}
+  .mbar a{display:flex;justify-content:center;align-items:center;gap:8px;padding:14px;border-radius:999px;font-weight:600;font-size:.95rem}
+  .mbar svg{width:18px;height:18px}
+  .wa-float{display:none}
+  footer{padding-bottom:110px}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  .tgrid{grid-template-columns:1fr}
+  .tcard.feature{grid-column:auto;grid-row:auto;min-height:440px;padding:34px 28px}
+  .tcard{min-height:auto}
+  .tcta{grid-column:auto;padding:30px 26px}
+  .ggrid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .team-grid{gap:16px}
+  .doc h3{font-size:1.2rem}.doc .role{font-size:.85rem}
+  .creds,.row2{grid-template-columns:1fr}
+  .tq{flex-basis:88%}
+  .hero-trust{gap:22px}
+  .f-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .float-card{padding:12px 14px;font-size:.82rem}.float-card .ic{width:36px;height:36px}
+  .logo img{height:38px}
+}
+</style>
+</head>
+<body>
+
+<!-- SVG icons -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2C2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.2 1.3 15.2 0 12 0 5.5 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.7c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.2z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></g></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m6-7-7 7 7 7"/></symbol>
+  <symbol id="i-arrow-r" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-7 7 7-7 7"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></g></symbol>
+  <symbol id="i-hosp" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M12 9v6m-3-3h6"/></g></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></g></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></g></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+</svg>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="ד״ר יונתן לימור — לדף הבית"><img src="img/logo-full.png" alt="Dr. Yonatan Leemor Aesthetic Clinic" width="317" height="69"></a>
+    <nav class="nav" aria-label="ניווט ראשי">
+      <a href="#about">אודות</a>
+      <a href="#treatments">טיפולים</a>
+      <a href="#gallery">לפני ואחרי</a>
+      <a href="#team">הצוות</a>
+      <a href="#reviews">ממליצים</a>
+      <a href="#contact">צור קשר</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="phone-link" href="tel:0548682445"><svg width="16" height="16"><use href="#i-phone"/></svg>054-8682445</a>
+      <a class="btn btn-dark" href="#contact">לתיאום ייעוץ</a>
+      <button class="burger" id="burger" aria-label="פתיחת תפריט"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mmenu" id="mmenu" aria-hidden="true">
+  <button class="close" id="mclose" aria-label="סגירת תפריט">✕</button>
+  <a href="#about">אודות</a><a href="#treatments">טיפולים</a><a href="#gallery">לפני ואחרי</a><a href="#team">הצוות</a><a href="#reviews">ממליצים</a><a href="#contact">צור קשר</a>
+</div>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rv">קליניקה לרפואה אסתטית · תל אביב</span>
+      <h1 class="rv d1">יופי טבעי,<strong>בדיוק <em>עדין.</em></strong></h1>
+      <p class="lead rv d2">הקליניקה של ד״ר יונתן לימור מתמחה בעיצוב שפתיים, עיצוב פנים ובוטוקס — עם גישה רפואית קפדנית, יחס אישי ותוצאות שנראות כמו הגרסה הכי טובה שלך.</p>
+      <div class="hero-ctas rv d3">
+        <a class="btn btn-dark" href="#contact">לתיאום שיחת ייעוץ <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="https://wa.me/972548682445" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>וואטסאפ</a>
+      </div>
+      <div class="hero-trust rv d3">
+        <div><b>Flat Lips</b>שיטת עיצוב השפתיים<br>המבוקשת בקליניקה</div>
+        <div><b>אוניברסיטת ת״א</b>בוגר בית הספר<br>לרפואה</div>
+        <div><b>מנחם בגין 156</b>קומה 27,<br>תל אביב</div>
+      </div>
+    </div>
+    <div class="hero-visual rv d2">
+      <div class="ring" aria-hidden="true"></div>
+      <div class="arch"><img src="img/hero.webp" alt="מראה טבעי ורענן לאחר טיפול אסתטי" width="1126" height="755" fetchpriority="high"></div>
+      <div class="float-card fc-2"><span class="ic"><svg><use href="#i-spark"/></svg></span><div><b>תוצאה טבעית</b>עדינה ומדויקת</div></div>
+      <div class="float-card fc-1"><span class="ic"><svg><use href="#i-heart"/></svg></span><div><span class="stars">★★★★★</span><b>"הגשים לי חלום"</b>ענבר מ.</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>עיצוב שפתיים Flat Lips</span><span>בוטוקס</span><span>פיסול קו לסת וסנטר</span><span>סקין בוסטר</span><span>עיצוב עצמות לחיים</span><span>פיסול אף ללא ניתוח</span><span>מילוי שקעי עיניים</span><span>מילוי רקות</span>
+  <span>עיצוב שפתיים Flat Lips</span><span>בוטוקס</span><span>פיסול קו לסת וסנטר</span><span>סקין בוסטר</span><span>עיצוב עצמות לחיים</span><span>פיסול אף ללא ניתוח</span><span>מילוי שקעי עיניים</span><span>מילוי רקות</span>
+</div></div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="portrait rv">
+      <div class="frame">
+        <div class="monogram">י״ל</div>
+        <img src="img/team/yonatan.jpg" alt="ד״ר יונתן לימור" onerror="this.remove()">
+      </div>
+      <div class="badge"><b>ד״ר יונתן לימור</b>מייסד ומנהל רפואי של הקליניקה</div>
+    </div>
+    <div>
+      <span class="eyebrow rv">נעים להכיר</span>
+      <h2 class="rv d1">רפואה אסתטית שמתחילה<br>ב<em>הקשבה</em></h2>
+      <p class="rv d2">ד״ר יונתן לימור הוא בוגר בית הספר לרפואה באוניברסיטת תל אביב, ביצע את הסטאז׳ בבית החולים תל השומר, ונחשב לאחד הרופאים המובילים בתחום הרפואה האסתטית — עם דגש על אמינות ומקצועיות ללא פשרות.</p>
+      <p class="rv d2">ד״ר לימור מקפיד להשתלם אצל רופאים מובילים בעולם ולהתעדכן בטכניקות החדשניות ביותר. כל טיפול בקליניקה עובר בדיקה מעמיקה שלו באופן אישי, כדי להבטיח איכות ובטיחות מרביות.</p>
+      <div class="creds rv d3">
+        <div class="cred"><svg><use href="#i-cap"/></svg><div><b>אוניברסיטת תל אביב</b>בית הספר לרפואה</div></div>
+        <div class="cred"><svg><use href="#i-hosp"/></svg><div><b>תל השומר</b>סטאז׳ במרכז הרפואי</div></div>
+        <div class="cred"><svg><use href="#i-globe"/></svg><div><b>השתלמויות בינלאומיות</b>אצל מובילי התחום בעולם</div></div>
+        <div class="cred"><svg><use href="#i-shield"/></svg><div><b>בטיחות מעל הכל</b>כל טיפול נבחן אישית</div></div>
+      </div>
+      <blockquote class="quote rv">״הדבר החשוב ביותר עבורי הוא לתאם ציפיות נכונות עם כל מטופל ומטופלת — עוד לפני שמתחילים.״</blockquote>
+      <a class="btn btn-dark rv" href="#contact">לשיחת ייעוץ עם ד״ר לימור <svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- TREATMENTS -->
+<section class="treat" id="treatments">
+  <div class="wrap">
+    <div class="treat-head">
+      <div>
+        <span class="eyebrow rv">What we do · הטיפולים שלנו</span>
+        <h2 class="rv d1">טיפולים מותאמים אישית<br>ל<em>כל</em> אזור בפנים</h2>
+      </div>
+      <p class="lead rv d2">בוטוקס, חומרי מילוי מבוססי חומצה היאלורונית וטיפולי עור מתקדמים כמו סקין בוסטרים וביוסטימולטורים — הכל בהתאמה מלאה לתווי הפנים שלך.</p>
+    </div>
+    <div class="tgrid">
+      <a href="#contact" class="tcard feature rv">
+        <div class="bg"><img src="img/gallery/g7.webp" alt="" loading="lazy"></div>
+        <span class="pill">הטיפול המבוקש ביותר</span>
+        <span class="tnum">01</span>
+        <h3>עיצוב שפתיים בשיטת Flat Lips</h3>
+        <p>עיצוב השפתיים הוא הטיפול המבוקש ביותר ברפואה האסתטית בכלל ובקליניקה שלנו בפרט. שיטת Flat Lips מעניקה שפתיים מלאות, מוגדרות וטבעיות — בלי מראה ״מנופח״.</p>
+        <span class="more">לפרטים ותיאום <svg><use href="#i-arrow"/></svg></span>
+      </a>
+      <a href="#contact" class="tcard rv d1"><span class="tnum">02</span><h3>בוטוקס</h3><p>הרפיית שרירי הבעה ומיתון קמטים — למראה רענן ונינוח, שעדיין נראה כמוך.</p><span class="more">לפרטים <svg><use href="#i-arrow"/></svg></span></a>
+      <a href="#contact" class="tcard rv d2"><span class="tnum">03</span><h3>פיסול קו לסת וסנטר</h3><p>קו הלסת מגדיר את הפנים. מילוי באזור הסנטר והלסת יוצר פרופיל אסתטי ומאוזן יותר.</p><span class="more">לפרטים <svg><use href="#i-arrow"/></svg></span></a>
+      <a href="#contact" class="tcard rv d1"><span class="tnum">04</span><h3>סקין בוסטר</h3><p>טיפול לחות עמוק מבפנים לשיפור איכות העור, הזוהר והמרקם — לעור רענן וחיוני.</p><span class="more">לפרטים <svg><use href="#i-arrow"/></svg></span></a>
+      <a href="#contact" class="tcard rv d2"><span class="tnum">05</span><h3>עיצוב עצמות לחיים</h3><p>החזרת נפח שאבד עם השנים למראה רענן, מוגדר וצעיר יותר.</p><span class="more">לפרטים <svg><use href="#i-arrow"/></svg></span></a>
+      <a href="#contact" class="tcard rv"><span class="tnum">06</span><h3>פיסול אף ללא ניתוח</h3><p>תיקון זוויות, קווי מתאר ופגמים באף — בלי חדר ניתוח ובלי החלמה ארוכה.</p><span class="more">לפרטים <svg><use href="#i-arrow"/></svg></span></a>
+      <a href="#contact" class="tcard rv d1"><span class="tnum">07</span><h3>מילוי שקעי עיניים</h3><p>חומר מילוי היאלורוני ייעודי לאזור, בתוספת ויטמינים — למבט צעיר ורענן.</p><span class="more">לפרטים <svg><use href="#i-arrow"/></svg></span></a>
+      <a href="#contact" class="tcard rv d2"><span class="tnum">08</span><h3>מילוי רקות</h3><p>מילוי בחומצה היאלורונית שמחזיר את הנפח ומאזן את פרופורציות הפנים.</p><span class="more">לפרטים <svg><use href="#i-arrow"/></svg></span></a>
+      <a href="#contact" class="tcard rv d3"><span class="tnum">09</span><h3>מילוי קמטי הבעה</h3><p>קמטי מריונטה וקמטי נזולביאל — למראה חלק, רך וצעיר יותר.</p><span class="more">לפרטים <svg><use href="#i-arrow"/></svg></span></a>
+      <a href="#contact" class="tcard rv"><span class="tnum">10</span><h3>חיוך חושף חניכיים</h3><p>טיפול Gummy Smile לחיוך מאוזן, בלי חשיפת יתר של החניכיים.</p><span class="more">לפרטים <svg><use href="#i-arrow"/></svg></span></a>
+      <div class="tcta rv d1"><div><h3>לא בטוחה מה מתאים לך?</h3><p>בשיחת ייעוץ אישית ד״ר לימור יבחן איתך את תווי הפנים ויתאים את הטיפול הנכון — בכנות ובלי התחייבות.</p></div><a class="btn btn-dark" href="#contact">לתיאום שיחת ייעוץ <svg><use href="#i-arrow"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why">
+  <div class="wrap center">
+    <span class="eyebrow rv">למה אנחנו?</span>
+    <h2 class="rv d1">שלושה עקרונות. <em>בכל טיפול.</em></h2>
+    <div class="why-grid">
+      <div class="why-item rv"><div class="num">01</div><h3>ניסיון</h3><p>ידע רפואי מעמיק, השתלמויות מתמשכות אצל מובילי התחום בעולם ועדכון שוטף בטכניקות החדשות ביותר.</p></div>
+      <div class="why-item rv d1"><div class="num">02</div><h3>תוצאות עדינות</h3><p>המטרה היא לא לשנות אותך — אלא להדגיש את מה שכבר יפה. תוצאה טבעית, מאוזנת ומדויקת.</p></div>
+      <div class="why-item rv d2"><div class="num">03</div><h3>מקצועיות</h3><p>כנות מלאה ותיאום ציפיות. אם טיפול לא נדרש — נגיד לך את זה. טובת המטופל/ת קודמת לכל.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="gal-head">
+      <div>
+        <span class="eyebrow rv">גלריה</span>
+        <h2 class="rv d1">לפני <em>ואחרי</em></h2>
+        <p class="lead rv d2">תוצאות אמיתיות של מטופלות ומטופלים בקליניקה.</p>
+      </div>
+      <div class="filters rv" role="group" aria-label="סינון גלריה">
+        <button class="on" data-f="all">הכל</button>
+        <button data-f="lips">שפתיים</button>
+        <button data-f="eyes">שקעי עיניים</button>
+        <button data-f="face">עיצוב פנים</button>
+      </div>
+    </div>
+    <div class="ggrid" id="ggrid">
+      <figure class="gitem rv" data-c="lips"><img src="img/gallery/g1.webp" alt="עיצוב שפתיים — לפני ואחרי" loading="lazy"><figcaption>עיצוב שפתיים</figcaption></figure>
+      <figure class="gitem rv d1" data-c="face"><img src="img/gallery/g2.webp" alt="מילוי קמטי הבעה — לפני ואחרי" loading="lazy"><figcaption>קמטי הבעה</figcaption></figure>
+      <figure class="gitem rv d2" data-c="face"><img src="img/gallery/g3.webp" alt="פיסול קו לסת וסנטר — לפני ואחרי" loading="lazy"><figcaption>קו לסת וסנטר</figcaption></figure>
+      <figure class="gitem rv d3" data-c="face"><img src="img/gallery/g4.webp" alt="פיסול אף ללא ניתוח — לפני ואחרי" loading="lazy"><figcaption>פיסול אף</figcaption></figure>
+      <figure class="gitem rv" data-c="eyes"><img src="img/gallery/g5.webp" alt="מילוי שקעי עיניים — לפני ואחרי" loading="lazy"><figcaption>שקעי עיניים</figcaption></figure>
+      <figure class="gitem rv d1" data-c="eyes"><img src="img/gallery/g6.webp" alt="טיפול בשקעי עיניים — לפני ואחרי" loading="lazy"><figcaption>שקעי עיניים</figcaption></figure>
+      <figure class="gitem rv d2" data-c="lips"><img src="img/gallery/g7.webp" alt="עיצוב שפתיים Flat Lips — לפני ואחרי" loading="lazy"><figcaption>Flat Lips</figcaption></figure>
+      <figure class="gitem rv d3" data-c="eyes"><img src="img/gallery/g8.webp" alt="מילוי שקעי עיניים — לפני ואחרי" loading="lazy"><figcaption>שקעי עיניים</figcaption></figure>
+    </div>
+    <p class="ba-note">* התוצאות משתנות מאדם לאדם. התמונות מוצגות באישור המטופלים.</p>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team" id="team">
+  <div class="wrap center">
+    <span class="eyebrow rv">הצוות הרפואי</span>
+    <h2 class="rv d1">הידיים <em>הטובות</em> שלך</h2>
+    <p class="lead rv d2">צוות רופאים מקצועי, קשוב ומסור, שפועל לפי הסטנדרטים והגישה של ד״ר לימור.</p>
+    <div class="team-grid">
+      <div class="doc lead-doc rv">
+        <div class="photo"><div class="monogram">י״ל</div><img src="img/team/yonatan.jpg" alt="ד״ר יונתן לימור" loading="lazy" onerror="this.remove()"></div>
+        <h3>ד״ר יונתן לימור</h3><div class="role">מייסד ומנהל רפואי</div>
+      </div>
+      <div class="doc rv d1">
+        <div class="photo"><div class="monogram">ג׳</div><img src="img/team/julia.jpg" alt="ד״ר ג׳וליה" loading="lazy" onerror="this.remove()"></div>
+        <h3>ד״ר ג׳וליה</h3><div class="role">רופאה אסתטית</div>
+      </div>
+      <div class="doc rv d2">
+        <div class="photo"><div class="monogram">א׳</div><img src="img/team/ilana.jpg" alt="ד״ר אילנה" loading="lazy" onerror="this.remove()"></div>
+        <h3>ד״ר אילנה</h3><div class="role">רופאה אסתטית</div>
+      </div>
+      <div class="doc rv d3">
+        <div class="photo"><div class="monogram">ט׳</div><img src="img/team/tal.jpg" alt="ד״ר טל" loading="lazy" onerror="this.remove()"></div>
+        <h3>ד״ר טל</h3><div class="role">רופאה אסתטית</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section style="background:var(--cream)">
+  <div class="wrap center">
+    <span class="eyebrow rv">איך זה עובד</span>
+    <h2 class="rv d1">הדרך שלך <em>לתוצאה</em></h2>
+    <div class="steps">
+      <div class="step rv"><div class="dot">1</div><h3>שיחת ייעוץ</h3><p>מכירים, מקשיבים למה שחשוב לך ועונים על כל שאלה.</p></div>
+      <div class="step rv d1"><div class="dot">2</div><h3>תכנון אישי</h3><p>בונים יחד תוכנית טיפול ומתאמים ציפיות בצורה כנה.</p></div>
+      <div class="step rv d2"><div class="dot">3</div><h3>הטיפול</h3><p>טיפול עדין ומדויק באווירה רגועה ונעימה.</p></div>
+      <div class="step rv d3"><div class="dot">4</div><h3>ליווי ומעקב</h3><p>זמינים עבורך גם אחרי — עד לתוצאה שתאהבי.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi" id="reviews">
+  <div class="wrap">
+    <div class="t-head">
+      <div>
+        <span class="eyebrow rv">לקוחות מספרים</span>
+        <h2 class="rv d1">המילים שלהן, <em style="color:var(--blush)">לא שלנו</em></h2>
+      </div>
+      <div class="t-nav">
+        <button id="tPrev" aria-label="הקודם"><svg><use href="#i-arrow-r"/></svg></button>
+        <button id="tNext" aria-label="הבא"><svg><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+    <div class="t-track" id="tTrack">
+      <article class="tq"><div class="mark">“</div><p>יחס מאד חם ומאיר פנים, טיפול מושלם ומקצועי מעל לכל ספק. ד״ר לימור מאד קשוב ואמפתי, חשובה לו טובת הלקוחה ולא הכסף. מייעץ ומטפל מתוך אכפתיות באמת מוחלטת. אני לא פגשתי עדיין רופא כזה מקצועי בתחום.</p><div class="who"><span class="av">ר</span><div><b>רוני מ.</b><span class="stars">★★★★★</span></div></div></article>
+      <article class="tq"><div class="mark">“</div><p>אהבתי את הכנות של ד״ר יונתן, הוא לא עשה לי פיסול אף כי ראה שאין צורך, ללא ספק שרופא אחר היה לוקח כסף ונענה לבקשתי. יונתן מקצועי, שירותי מאוד ואמין. תודה רבה! תצליח!!!!!</p><div class="who"><span class="av">ל</span><div><b>ליטל ר.</b><span class="stars">★★★★★</span></div></div></article>
+      <article class="tq"><div class="mark">“</div><p>ד"ר יונתן מדהים, סבלני, רגוע ומקצוען!! אחרי אינסוף המלצות, הגעתי ואני מצטערת שלא באתי קודם!! הגשים לי חלום. אין ספק שנפגש עוד! תודה רבה😍🥰</p><div class="who"><span class="av">ע</span><div><b>ענבר מ.</b><span class="stars">★★★★★</span></div></div></article>
+      <article class="tq"><div class="mark">“</div><p>הרופא מחייך, נחמד מאוד, מסביר הכל לאט לאט, מזריק באופן לא כואב ועושה שפתיים הכי יפות וטבעיות בעולם! ראיתי תמונות של כמעט כל רופאי ישראל וחו״ל — לא ראיתי כמו העבודה שלכם. ליאור המזכירה מקסימה, חייכנית, מסבירה, מרגיעה ועונה להודעות מהר.</p><div class="who"><span class="av">מ</span><div><b>מרים ס.</b><span class="stars">★★★★★</span></div></div></article>
+      <article class="tq"><div class="mark">“</div><p>האווירה בקליניקה מאוד נעימה. דר יונתן מאוד קשוב. הרגשתי כמה חשוב היה לו להשיג את התוצאה שרציתי והיה מאוד סבלני לכל בקשותיי.</p><div class="who"><span class="av">ל</span><div><b>לי ז.</b><span class="stars">★★★★★</span></div></div></article>
+      <article class="tq"><div class="mark">“</div><p>בזמן שישבתי אצל הרופא, הוסבר לי התהליך בצורה נעימה. הרופא משרה אווירת רוגע ועונה על כל שאלה בצורה עניינית ומובנת. לגמרי נפתח לי עולם חדש.</p><div class="who"><span class="av">נ</span><div><b>ניצן ח.</b><span class="stars">★★★★★</span></div></div></article>
+      <article class="tq"><div class="mark">“</div><p>ד״ר יונתן מקסים שאין דברים כאלה. חששתי בהתחלה מהכאב אבל מהר מאוד הבנתי שאני בידיים טובות. ממליצה בחום!!❤️🙏🏼</p><div class="who"><span class="av">ל</span><div><b>ליאור נ.</b><span class="stars">★★★★★</span></div></div></article>
+      <article class="tq"><div class="mark">“</div><p>אהבתי מאוד את היחס האישי, מקצועיות ברמה מאוד גבוהה, וכמובן התוצאה הסופית שיצאה מושלמת ואני מאוד מרוצה!</p><div class="who"><span class="av">ל</span><div><b>לינוי ב.</b><span class="stars">★★★★★</span></div></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap cbox">
+    <div class="c-info">
+      <span class="eyebrow">נשמח להכיר</span>
+      <h2>בואי נדבר על<br>מה שחשוב <em>לך</em></h2>
+      <p style="color:var(--ink-2);position:relative;z-index:1">השאירי פרטים ונחזור אלייך לתיאום שיחת ייעוץ — ללא התחייבות.</p>
+      <ul class="c-list">
+        <li><span class="ic"><svg><use href="#i-phone"/></svg></span><div><small>טלפון</small><b><a href="tel:0548682445" dir="ltr">054-868-2445</a></b></div></li>
+        <li><span class="ic"><svg><use href="#i-wa"/></svg></span><div><small>וואטסאפ</small><b><a href="https://wa.me/972548682445" target="_blank" rel="noopener">שליחת הודעה מהירה</a></b></div></li>
+        <li><span class="ic"><svg><use href="#i-pin"/></svg></span><div><small>כתובת הקליניקה</small><b>מנחם בגין 156, קומה 27, תל אביב</b></div></li>
+        <li><span class="ic"><svg><use href="#i-mail"/></svg></span><div><small>אימייל</small><b><a href="mailto:dryonatanleemor@gmail.com">dryonatanleemor@gmail.com</a></b></div></li>
+      </ul>
+      <div class="socials">
+        <a href="https://www.instagram.com/dr.yonatanleemor/" target="_blank" rel="noopener" aria-label="אינסטגרם"><svg><use href="#i-ig"/></svg></a>
+        <a href="https://www.facebook.com/Dr.yonatanleemor/" target="_blank" rel="noopener" aria-label="פייסבוק"><svg><use href="#i-fb"/></svg></a>
+        <a href="https://wa.me/972548682445" target="_blank" rel="noopener" aria-label="וואטסאפ"><svg><use href="#i-wa"/></svg></a>
+      </div>
+    </div>
+    <form class="c-form" id="cform">
+      <h3>לתיאום שיחת ייעוץ</h3>
+      <p>מלאי את הפרטים — ההודעה תישלח ישירות לוואטסאפ של הקליניקה.</p>
+      <div class="row2">
+        <div class="field"><label for="fn">שם מלא *</label><input id="fn" name="name" required autocomplete="name"></div>
+        <div class="field"><label for="fp">טלפון *</label><input id="fp" name="phone" type="tel" required autocomplete="tel" dir="ltr" style="text-align:right"></div>
+      </div>
+      <div class="field"><label for="ft">טיפול שמעניין אותך</label>
+        <select id="ft" name="treat">
+          <option>עדיין לא בטוחה — אשמח לייעוץ</option>
+          <option>עיצוב שפתיים Flat Lips</option><option>בוטוקס</option><option>פיסול קו לסת וסנטר</option><option>סקין בוסטר</option><option>עיצוב עצמות לחיים</option><option>פיסול אף ללא ניתוח</option><option>מילוי שקעי עיניים</option><option>מילוי רקות</option><option>מילוי קמטי הבעה</option><option>חיוך חושף חניכיים</option>
+        </select></div>
+      <div class="field"><label for="fm">הודעה</label><textarea id="fm" name="msg" rows="3"></textarea></div>
+      <label class="consent"><input type="checkbox" required> מדיניות הפרטיות מקובלת עלי, ואני מסכימ/ה לקבל מסרים פרסומיים מיולי קליניק בע"מ</label>
+      <button class="btn btn-dark" type="submit">שליחה ותיאום ייעוץ <svg><use href="#i-arrow"/></svg></button>
+    </form>
+  </div>
+  <div class="wrap"><div class="map"><iframe title="מפת הגעה לקליניקה" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%D7%9E%D7%A0%D7%97%D7%9D+%D7%91%D7%92%D7%99%D7%9F+156+%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91&output=embed"></iframe></div></div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <div class="f-logo"><img src="img/logo-full.png" alt="Dr. Yonatan Leemor"></div>
+        <p>קליניקה לרפואה אסתטית של ד״ר יונתן לימור. עיצוב שפתיים, עיצוב פנים, בוטוקס ועוד — בגישה טבעית, עדינה ומקצועית.</p>
+      </div>
+      <div><h4>טיפולים</h4><ul><li><a href="#treatments">עיצוב שפתיים</a></li><li><a href="#treatments">בוטוקס</a></li><li><a href="#treatments">פיסול קו לסת</a></li><li><a href="#treatments">סקין בוסטר</a></li><li><a href="#treatments">מילוי שקעי עיניים</a></li></ul></div>
+      <div><h4>ניווט</h4><ul><li><a href="#about">אודות</a></li><li><a href="#gallery">לפני ואחרי</a></li><li><a href="#team">הצוות</a></li><li><a href="#reviews">ממליצים</a></li><li><a href="#contact">צור קשר</a></li></ul></div>
+      <div><h4>צור קשר</h4><ul><li>מנחם בגין 156, ק׳ 27, תל אביב</li><li><a href="tel:0548682445" dir="ltr">054-868-2445</a></li><li><a href="mailto:dryonatanleemor@gmail.com">dryonatanleemor@gmail.com</a></li></ul></div>
+    </div>
+    <div class="f-bottom"><span>© כל הזכויות שמורות לד״ר יונתן לימור</span><span><a href="https://www.dryonatanleemor.co.il/accessibility/">הצהרת נגישות</a> · <a href="https://www.dryonatanleemor.co.il/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%a4%d7%a8%d7%98%d7%99%d7%95%d7%aa/">מדיניות פרטיות</a> · <a href="https://www.dryonatanleemor.co.il/%d7%aa%d7%a7%d7%a0%d7%95%d7%9f/">תקנון</a></span></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/972548682445" target="_blank" rel="noopener" aria-label="שליחת הודעת וואטסאפ"><svg><use href="#i-wa"/></svg></a>
+<div class="mbar">
+  <a href="tel:0548682445" style="background:var(--ink);color:#fff"><svg><use href="#i-phone"/></svg>חייגי עכשיו</a>
+  <a href="https://wa.me/972548682445" target="_blank" rel="noopener" style="background:#25d366;color:#fff"><svg><use href="#i-wa"/></svg>וואטסאפ</a>
+</div>
+
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="תצוגת תמונה"><button id="lbClose" aria-label="סגירה">✕</button><img alt=""></div>
+
+<script>
+(()=>{
+  const hdr=document.getElementById('hdr');
+  const onScroll=()=>hdr.classList.toggle('scrolled',scrollY>20);
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // reveal
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+  // mobile menu
+  const mm=document.getElementById('mmenu');
+  const toggle=o=>{mm.classList.toggle('open',o);mm.setAttribute('aria-hidden',!o);document.body.style.overflow=o?'hidden':''};
+  document.getElementById('burger').onclick=()=>toggle(true);
+  document.getElementById('mclose').onclick=()=>toggle(false);
+  mm.querySelectorAll('a').forEach(a=>a.onclick=()=>toggle(false));
+
+  // gallery filter
+  document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+    document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+    const f=b.dataset.f;document.querySelectorAll('.gitem').forEach(g=>g.classList.toggle('hide',f!=='all'&&g.dataset.c!==f));
+  });
+
+  // lightbox
+  const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+  document.querySelectorAll('.gitem').forEach(g=>g.onclick=()=>{const i=g.querySelector('img');lbi.src=i.src;lbi.alt=i.alt;lb.classList.add('open')});
+  lb.onclick=e=>{if(e.target!==lbi)lb.classList.remove('open')};
+  addEventListener('keydown',e=>{if(e.key==='Escape'){lb.classList.remove('open');toggle(false)}});
+
+  // testimonials (RTL: scrollLeft is negative/0 in modern browsers)
+  const tr=document.getElementById('tTrack');
+  const step=()=>tr.querySelector('.tq').offsetWidth+22;
+  document.getElementById('tNext').onclick=()=>tr.scrollBy({left:-step(),behavior:'smooth'});
+  document.getElementById('tPrev').onclick=()=>tr.scrollBy({left:step(),behavior:'smooth'});
+
+  // form -> WhatsApp
+  document.getElementById('cform').addEventListener('submit',e=>{
+    e.preventDefault();const f=e.target.elements;
+    const txt=`שלום, אשמח לתאם שיחת ייעוץ 🌸\nשם: ${f.name.value}\nטלפון: ${f.phone.value}\nטיפול: ${f.treat.value}${f.msg.value?`\nהודעה: ${f.msg.value}`:''}`;
+    window.open('https://wa.me/972548682445?text='+encodeURIComponent(txt),'_blank','noopener');
+  });
+})();
+</script>
+</body>
+</html>
