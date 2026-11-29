@@ -252,6 +252,56 @@ img.circ{position:absolute!important;left:9%;top:50%;width:82%!important;height:
 .nav-btns{display:flex;gap:8px;margin-top:10px}
 .nav-btns a{font-size:.85rem;font-weight:600;padding:7px 16px;border-radius:999px;background:#fff;color:var(--ink);transition:.3s}
 .nav-btns a:hover{background:var(--ink);color:#fff}
+/* skip link + focus */
+.skip{position:absolute;top:-60px;right:16px;background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;z-index:200;transition:top .2s}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--rose-deep);outline-offset:3px}
+
+/* policy modal */
+.pmodal{position:fixed;inset:0;z-index:150;background:rgba(30,25,24,.55);display:none;align-items:center;justify-content:center;padding:20px}
+.pmodal.open{display:flex}
+.pbox{background:#fff;border-radius:24px;max-width:760px;width:100%;max-height:86vh;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.phead{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 28px;border-bottom:1px solid var(--line)}
+.phead h2{font-size:1.6rem;margin:0}
+.phead button{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);font-size:1.1rem;flex:none}
+.pbody{overflow-y:auto;padding:24px 28px 30px;font-size:.98rem;line-height:1.8;color:var(--ink-2)}
+.pbody h3{font-family:var(--sans);font-weight:700;font-size:1.05rem;color:var(--ink);margin:20px 0 6px}
+.pbody p{margin-bottom:10px}
+
+/* cookie banner */
+.cookie{position:fixed;bottom:20px;right:20px;left:20px;max-width:620px;margin-inline:auto;z-index:120;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:20px 22px;display:none;gap:16px;align-items:center;flex-wrap:wrap;font-size:.92rem;line-height:1.6}
+.cookie.show{display:flex}
+.cookie p{flex:1 1 300px;color:var(--ink-2)}
+.cookie p a{color:var(--rose-deep);text-decoration:underline;cursor:pointer}
+.cookie .cbtns{display:flex;gap:8px}
+.cookie .cbtns button{padding:10px 20px;border-radius:999px;font-weight:600;font-size:.9rem}
+.cookie .acc{background:var(--ink);color:#fff}
+.cookie .rej{border:1px solid var(--ink)}
+
+/* accessibility widget */
+.a11y-btn{position:fixed;right:24px;bottom:24px;z-index:60;width:56px;height:56px;border-radius:50%;background:#1d5fa8;color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px -8px rgba(29,95,168,.6)}
+.a11y-btn svg{width:30px;height:30px}
+.a11y-panel{position:fixed;right:24px;bottom:92px;z-index:130;width:290px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:18px;display:none}
+.a11y-panel.open{display:block}
+.a11y-panel h2{font-family:var(--sans);font-size:1.1rem;font-weight:700;margin:0 0 12px}
+.a11y-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.a11y-grid button{border:1px solid var(--line);border-radius:12px;padding:10px 8px;font-size:.85rem;font-weight:600;background:var(--cream);line-height:1.3}
+.a11y-grid button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.a11y-panel .row{display:flex;gap:8px;margin-top:10px}
+.a11y-panel .row button{flex:1;border-radius:12px;padding:9px;font-size:.85rem;font-weight:600}
+.a11y-panel .reset{border:1px solid var(--ink)}
+.a11y-panel .stmt{background:var(--blush)}
+/* a11y modes */
+html.a11y-contrast :is(main,.hdr,footer,.marquee){filter:contrast(1.35)}
+html.a11y-gray :is(main,.hdr,footer,.marquee){filter:grayscale(1)}
+html.a11y-contrast.a11y-gray :is(main,.hdr,footer,.marquee){filter:grayscale(1) contrast(1.35)}
+html.a11y-links a{text-decoration:underline!important;outline:2px dashed #1d5fa8;outline-offset:2px}
+html.a11y-font body,html.a11y-font h1,html.a11y-font h2,html.a11y-font h3,html.a11y-font .latin{font-family:Arial,Helvetica,sans-serif!important;letter-spacing:0!important}
+html.a11y-still *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+html.a11y-still .rv{opacity:1!important;transform:none!important}
+html.a11y-cursor,html.a11y-cursor *{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l16 10-7 1 4 8-3 1-4-8-6 5z' fill='%23000' stroke='%23fff' stroke-width='1'/%3E%3C/svg%3E") 4 2,auto!important}
+.form-note{font-size:.82rem;color:var(--muted);margin:-6px 0 14px}
+@media (max-width:860px){.a11y-btn{bottom:86px;right:16px;width:50px;height:50px}.a11y-panel{right:16px;bottom:146px}.cookie{bottom:84px}}
 /* footer */
 footer{background:#221e1c;color:rgba(255,255,255,.65);padding:80px 0 30px;font-size:.95rem}
 .f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.08)}
@@ -365,6 +415,7 @@ footer a:hover{color:var(--blush)}
   <symbol id="i-fb" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
 </svg>
 
+<a class="skip" href="#about">דילוג לתוכן הראשי</a>
 <header class="hdr" id="hdr">
   <div class="wrap">
     <a href="#top" class="logo" aria-label="ד״ר יונתן לימור, לדף הבית"><img src="data:image/png;base64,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" alt="Dr. Yonatan Leemor Aesthetic Clinic" width="317" height="69"></a>
@@ -581,7 +632,9 @@ footer a:hover{color:var(--blush)}
           <option>עיצוב שפתיים Flat Lips</option><option>בוטוקס</option><option>פיסול קו לסת וסנטר</option><option>סקין בוסטר</option><option>עיצוב עצמות לחיים</option><option>פיסול אף ללא ניתוח</option><option>מילוי שקעי עיניים</option><option>מילוי רקות</option><option>מילוי קמטי הבעה</option><option>חיוך חושף חניכיים</option>
         </select></div>
       <div class="field"><label for="fm">הודעה</label><textarea id="fm" name="msg" rows="3"></textarea></div>
-      <label class="consent"><input type="checkbox" required> מדיניות הפרטיות מקובלת עלי, ואני מסכימ/ה לקבל מסרים פרסומיים מיולי קליניק בע"מ</label>
+      <p class="form-note">מומלץ שלא לכלול בפנייה מידע רפואי או מידע רגיש אחר.</p>
+      <label class="consent"><input type="checkbox" name="privacy" required> קראתי ואני מסכימ/ה ל<a href="#" data-pol="privacy" style="text-decoration:underline">מדיניות הפרטיות</a> *</label>
+      <label class="consent" style="margin-top:-12px"><input type="checkbox" name="marketing"> אני מסכימ/ה לקבל מסרים פרסומיים מיולי קליניק בע"מ (לא חובה)</label>
       <button class="btn btn-dark" type="submit">שליחה ותיאום ייעוץ <svg><use href="#i-arrow"/></svg></button>
     </form>
   </div>
@@ -599,7 +652,7 @@ footer a:hover{color:var(--blush)}
       <div><h4>ניווט</h4><ul><li><a href="#about">אודות</a></li><li><a href="#gallery">לפני ואחרי</a></li><li></li><li><a href="#reviews">המלצות</a></li><li><a href="#contact">צור קשר</a></li></ul></div>
       <div><h4>צור קשר</h4><ul><li>מנחם בגין 156, קומה 27, תל אביב</li><li><a href="tel:0548682445" dir="ltr">054-868-2445</a></li><li><a href="mailto:dryonatanleemorclinic@gmail.com">dryonatanleemorclinic@gmail.com</a></li></ul></div>
     </div>
-    <div class="f-bottom"><span>© כל הזכויות שמורות לד״ר יונתן לימור</span><span><a href="https://www.dryonatanleemor.co.il/accessibility/">הצהרת נגישות</a> · <a href="https://www.dryonatanleemor.co.il/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%a4%d7%a8%d7%98%d7%99%d7%95%d7%aa/">מדיניות פרטיות</a> · <a href="https://www.dryonatanleemor.co.il/%d7%aa%d7%a7%d7%a0%d7%95%d7%9f/">תקנון</a></span></div>
+    <div class="f-bottom"><span>© כל הזכויות שמורות לד״ר יונתן לימור</span><span><a href="#" data-pol="access">הצהרת נגישות</a> · <a href="#" data-pol="privacy">מדיניות פרטיות</a> · <a href="#" data-pol="cookies">מדיניות עוגיות</a> · <a href="#" data-pol="terms">תקנון</a> · <a href="#" id="cookieSettings">הגדרות עוגיות</a></span></div>
   </div>
 </footer>
 
@@ -609,6 +662,112 @@ footer a:hover{color:var(--blush)}
   <a href="https://wa.me/972548682445" target="_blank" rel="noopener" style="background:#25d366;color:#fff"><svg><use href="#i-wa"/></svg>וואטסאפ</a>
 </div>
 
+<template id="pol-privacy" data-title="מדיניות פרטיות">
+<h3>מדיניות פרטיות אתר ד"ר יונתן לימור | יולי קליניק</h3>
+<p>מדיניות פרטיות זו חלה על אתר מרפאת ד"ר יונתן לימור, המופעל על ידי יולי קליניק בע"מ, ח.פ. 51661522, דרך מנחם בגין 156 קומה 27 תל-אביב (להלן: "החברה" ו"האתר", בהתאמה). לפניות בענייני פרטיות ניתן לפנות לחברה בכתובת הדוא"ל dryonatanleemorclinic@gmail.com</p>
+<p>החברה מכבדת את פרטיות המבקרים באתר. מדיניות זו מסבירה איזה מידע נאסף בעת הגלישה באתר ובעת השארת פרטים בטופס יצירת קשר, לאילו מטרות הוא משמש, למי הוא עשוי להימסר ומהן זכויותיך ביחס אליו. השימוש בקובצי עוגיות ובפיקסלים מפורט להלן; ככל שקיימת באתר מדיניות עוגיות נפרדת, ניתן לעיין גם בה.</p>
+<h3>1. עיון בתנאי השימוש ומדיניות הפרטיות, לפני השימוש:</h3>
+<p>1.1. מומלץ לעיין במדיניות זו ובתנאי השימוש באתר לפני הגלישה או מסירת פרטים.</p>
+<p>1.2. מדיניות זו חלה על הגלישה באתר ועל פניות המתקבלות באמצעות טופס יצירת הקשר בו. היא אינה מסדירה טיפול רפואי או התקשרות לקבלת שירותים מחוץ לאתר; ככל שיידרש טיפול במידע במסגרת התקשרות כאמור, יימסר מידע מתאים בנפרד.</p>
+<p>1.3. החברה רשאית לעדכן מדיניות זו מעת לעת באמצעות פרסום נוסח מעודכן באתר. עדכון מהותי יובא לידיעת המשתמשים בדרך סבירה, ככל שהדבר מתאפשר בנסיבות. הנוסח המעודכן יחול ממועד פרסומו ואילך, בכפוף לדין.</p>
+<h3>2. השימוש באתר:</h3>
+<p>2.1. השימוש באתר כפוף לתנאי השימוש המפורסמים בו. האתר הוא אתר תדמית ומידע; לא ניתן באמצעותו לרכוש שירות, להזמין טיפול בתשלום או לשלם עבורו. פנייה באמצעות טופס יצירת הקשר אינה יוצרת כשלעצמה יחסי רופא-מטופל, אלא רק בקשה ליצירת קשר.</p>
+<h3>3. מדיניות פרטיות:</h3>
+<p>3.1. סוגי המידע הנאספים באמצעות האתר:</p>
+<p>באמצעות האתר נאספים פרטים שהמשתמש מוסר בטופס יצירת הקשר ומידע על השימוש באתר הנאסף באמצעות קובצי עוגיות ופיקסלים. אין חובה חוקית למסור פרטים באמצעות הטופס; עם זאת, ללא פרטי קשר ייתכן שלא נוכל להיענות לפניה ליצירת קשר. ניתן להגדיר העדפות בנוגע לעוגיות באמצעות הכלים הזמינים באתר, ככל שקיימים, ובאמצעות הגדרות הדפדפן, בכפוף להשפעת הבחירה על פעולת האתר.</p>
+<h3>פירוט סוגי המידע הנאספים:</h3>
+<p>(א) מידע על גלישה ושימוש באתר: קובצי עוגיות, פיקסלים וכלי מדידה דומים עשויים לאסוף נתונים כגון כתובת IP, סוג דפדפן ומכשיר, מועדי ביקור, דפים שנצפו ופעולות שבוצעו באתר. מידע זה משמש לתפעול האתר, למדידת היקף השימוש בו ולניתוח סטטיסטי, וכן למדידת פעילות פרסומית או להתאמתה, ככל שמופעלים באתר כלי פרסום כאמור. חלק מהכלים עשויים להיות מופעלים על ידי ספקים חיצוניים ולעבד נתונים בהתאם לתנאים החלים על שירותיהם. שימוש בעוגיות או בפיקסלים הטעון הסכמה ייעשה לאחר קבלת הסכמה מתאימה; ניתן לשנות העדפות לפי הכלים הזמינים באתר ובהגדרות הדפדפן.</p>
+<p>(ב) פרטי יצירת קשר: בעת מילוי טופס הפנייה באתר נאספים הפרטים שהמשתמש מזין בו, כגון שם, מספר טלפון, כתובת דוא"ל. המידע משמש לקבלת הפנייה ולמתן מענה, לרבות תיאום שיחה או המשך קשר בקשר לפנייה. מומלץ שלא לכלול בפנייה מידע רפואי או מידע רגיש אחר שאינו נחוץ לשם יצירת קשר.</p>
+<p>3.2. מטרות השימוש במידע: החברה משתמשת בפרטי הפנייה כדי לחזור לפונה, להשיב לבקשתו ולנהל את התכתובת עמו; ובמידע הגלישה כדי להפעיל את האתר, לשמור על אבטחתו, להפיק נתוני שימוש סטטיסטיים ולמדוד ולנטר פעילות פרסומית, ככל שקיימת. מידע עשוי להישמר או לשמש גם לשם עמידה בחובה לפי דין או הגנה על זכויות החברה. המידע, לרבות המידע הסטטיסטי, עשוי לשמש גם לטובת קידום הצרכים והאינטרסים המסחריים של החברה. משלוח דברי פרסומת באמצעות פרטי הקשר ייעשה בכפוף לקבלת הסכמה פוזיטיבית על-דרך סימון תיבה מתאימה במקום המאפשר השארת פרטים.</p>
+<p>3.3. גישה למידע וספקי שירות: הגישה למידע מוגבלת למי שנדרשים לו לצורך מתן מענה לפניות, תפעול האתר, אחסון, אבטחה וניתוח נתוני גלישה, ובהם עובדים ונותני שירות מטעם החברה, בכפוף להסדרים המתאימים ולהוראות הדין. ספקי עוגיות ופיקסלים, ככל שכליהם מופעלים באתר, עשויים לקבל נתוני גלישה באמצעות הכלים שלהם. שימוש בשירותים אלה עשוי להיות כרוך בעיבוד מידע מחוץ לישראל; ככל שיועבר מידע אישי לחו"ל, הדבר ייעשה בהתאם לדרישות הדין החל.</p>
+<p>3.4. משך שמירת המידע: פרטי פנייה יישמרו למשך הזמן הנדרש למתן מענה, להמשך טיפול בפנייה ולצרכים לגיטימיים הקשורים בה; ובמידת הצורך למשך תקופה נוספת הנדרשת לפי דין או לשם הגנה על זכויות. משך השמירה של נתוני גלישה עשוי להשתנות לפי סוג העוגייה או הפיקסל והגדרות הכלי שבו נעשה שימוש; בתום התקופה הרלוונטית המידע יימחק או יעבור אנונימיזציה, ככל שניתן ובהתאם לדין.</p>
+<p>3.5. הזכויות שלך בנוגע למידע: (א) עיון: זכותך לברר האם החברה מחזיקה במידע הקשור בך, ולבקש לעיין במידע בכל עת. (ב) הסרה: זכותך גם לבקש להסיר פרטים הקשורים בך או חלקם, לא לשמור אותם או להפסיק להשתמש בהם. (ג) תיקון ומחיקה: זכותך לדרוש את מחיקת המידע, במקרים בהם החוק מאפשר זאת. (ד) התנגדות: זכותך להתנגד לשימוש במידע מסויים למטרות שיווקיות או אחרות. (ה) חזרה מהסכמה: זכותך לחזור בך מהסכמתך לשימוש במידע וזאת בכל עת. כאשר החזרה מהסכמתך לא תשפיע על החוקיות של עיבוד המידע שהתרחש לפני. כל פנייה בעניינים אלו יש לעשות על-דרך פניה כתובה, לדוא"ל: dryonatanleemorclinic@gmail.com והפניה תיענה בתוך 14 ימי עסקים על-ידי הגורם הרלוונטי האמון על ענייני הפרטיות בחברה. לעניין זה, גב' ליאור חולי היא הגורם הרלוונטי. לרוב, המידע יסופק בדרך דיגיטלית. ולכן ייתכן שהחברה תדרוש ממך להוכיח את זהותך לפני שיסופק המידע הקשור בך.</p>
+<p>3.6. אבטחת וסודיות המידע: המידע מאוחסן בצורה מאובטחת, כדין. לטובת זה החברה מפעילה אמצעים אלקטרוניים ופיסיים תוך התאמתם לדין (ככול ובמידה שהדין חל על החברה). עם זאת, חשוב להדגיש: טרם נמצא פתרון עולמי לאבטחה הרמטית ומוחלטת והמשתמשים מודעים לכך שתמיד קיים סיכון מסוים בשירותים המובססים על עיבוד מידע, בפרט בעת העברתו ברשת האינטרנט והם מסכימת למסירת המידע ואיסופו בהתאם להוראות מדיניות הפרטיות והדין ונוטלים על עצמם את הסיכון לקיומם של אירועי אבטחת מידע אשר בעקבותיהם תושפע סודיות, שלמות או זמינות המידע ולא תהיה לחברה כל אחריות לכל נזק שיגרם למשתמשים או למי מטעמם עקב כך.</p>
+<p>3.7. לטובת שמירה על המידע ועל סודיות המידע, החברה נוקטת את הפעולות והמהלכים הבאים: (1) ניהול הרשאות גישה למערכות המידע של החברה והגבלתן; (2) ניהול סיסמאות; (3) התקנת חומות אש; (4) תיעוד של גישות לתוכנת החברה ושל אירועי אבטחה המעלים חשש לפגיעה בשלמות המידע או לשימוש בו ללא הרשאה; (5) גיבוי תקופתי תדיר של המידע; (6) אימוץ נהלים פנימיים לטובת שמירה על המידע ואבטחתו; (7) ביצוע ביקורות שגרתיות לטובת ווידוא שהכללים הנ"ל אכן נאכפים. האתר מאוחסן בשרתי חברת VPS בגרמניה. והמידע מהשארת הפרטים נשמר במערכות החברה באמצעות CRM מבית "איזי ביזי לעסקים בע"מ"; השומר ומאבטח את המידע בשרתי AWS מבית אמזון; אשר לפי פרסומיה, שרתיה מנוהלים בהתאם לסטנדרט בינלאומי מחמיר בכל הנוגע לאבטחת מידע והגנה על הפרטיות.</p>
+<p>3.8. מידע רפואי ופרטים רגישים: טופס יצירת הקשר מיועד להשארת פרטים לשם מענה לפנייה, ולא למסירת מידע רפואי. מומלץ שלא לצרף אליו אבחנות, מסמכים רפואיים או פרטים רגישים אחרים. אם בכל זאת יימסר מידע כזה ביוזמת הפונה, החברה תטפל בו רק ככל שנדרש לטיפול בפנייה ובהתאם לדין.</p>
+<h3>4. מסירת מידע לצדדים שלישיים:</h3>
+<p>4.1. מסירת מידע לצדדים שלישיים: החברה עשויה לאפשר גישה למידע או למסור אותו לנותני שירות הדרושים להפעלת האתר ולטיפול בפניות, כגון ספקי אירוח, תפעול טפסים, שירותי דוא"ל, אבטחה, מדידה ופרסום דיגיטלי, ככל שנעשה בהם שימוש. נתוני גלישה עשויים להיאסף גם בידי ספקי עוגיות ופיקסלים כמפורט לעיל. נוסף על כך, מידע עשוי להימסר אם הדבר נדרש על פי דין או צו שיפוטי, לצורך הגנה על זכויות או התמודדות עם שימוש בלתי חוקי, או במסגרת שינוי מבני של פעילות החברה, בכפוף לדין ולהגנות המתאימות. אין באמור כדי להתיר מסירת פרטי פנייה לשותפים עסקיים לצורכי שיווק שלהם ללא בסיס מתאים בדין.</p>
+<p>4.2. מידע סטטיסטי ואנונימי: החברה רשאית להשתמש בנתונים מצרפיים או בנתונים שעברו אנונימיזציה באופן שאינו מאפשר זיהוי אדם, לצורך ניתוח פעילות האתר ושיפורה. ככל שנתוני גלישה מאפשרים זיהוי אדם במישרין או בעקיפין, הם יטופלו כמידע אישי בהתאם למדיניות זו ולדין.</p>
+</template>
+<template id="pol-cookies" data-title="מדיניות עוגיות (קוקיז)">
+<h3>מדיניות העוגיות ואיסוף המידע</h3>
+<p>הגעת לעמוד מדיניות העוגיות באתר האינטרנט של מרפאת ד"ר יונתן לימור, המופעל על ידי יולי קליניק בע"מ ח.פ 516517372 (להלן: "החברה"). כתובת החברה היא בדרך מנחם בגין 156 קומה 27 תל-אביב. ניתן ליצור עם החברה קשר באמצעות דוא"ל: Dryonatanleemorclinic@gmail.com. מדיניות העוגיות היא חלק בלתי נפרד ממדיניות הפרטיות החלה על השימוש באתר. חשוב לקרוא את מדיניות קבצי העוגיות ואיסוף המידע באתר ולהבינה. יש (ומומלץ) לעיין במדיניות הפרטיות המלאה, בסרגל התחתון של האתר.</p>
+<p>בהתאם, זו היא הודעה המפרטת את מדיניות השימוש בעוגיות, לנוחותך ולידיעתך:</p>
+<p>1. במסגרת השימוש שעושה החברה בנכסיה הדיגיטליים, לרבות בקמפיינים שיווקים ברשתות החברתיות, עושה החברה שימוש בכלים אוטומטיים שונים כגון cookies (להלן: "עוגיות"), tags, pixels וכלים דומים (להלן: "טכנולוגיות ניטור") באמצעות כלים אלו נאסף ונצבר מידע על אודות פעילות המשתמשים בנכסיה הדיגיטליים של החברה ולעיתים גם באתרים חיצוניים.</p>
+<h3>מה המשמעות של עוגיות ו-PIXELS ?</h3>
+<p>2. עוגיות ו-PIXELS הם קבצי טקסט קטנים, תווים ותמונות זעירות וכן קטעי קוד, המוטמעים בדפי האתר. עם גישה לנכסים הדיגיטליים של החברה, טכנולוגיות אלה מאפשרות לזהות האם התבצעה פעולה מסוימת. לדוגמה: כאשר המשתמש עושה שימוש בנכסיה הדיגטליים של החברה העוגיות וה-PIXELS יפיקו הודעה שתלמד על ביצוע הפעולה על-ידי המשתמש. כך מתאפשר לחברה למדוד תגובות לפעילות שיווקית, לשפר את השירות, להבטיח את אבטחת המידע ולמנוע הונאות. חלק מהעוגיות נמחקות עם סגירת הדפדפן וחלקן נשמרות בזיכרון המכשיר או בשרתים של החברה ושל ספקי השירות מטעמה. חזרה לגלישה, תוך שימוש באותו שרת שיצר את העוגיות וה-PIXELS, מקנה לשרת אפשרות מעשית לזהות את המשתמש ולהשתמש במידע שנצבר ביחס אליו. יובהר לא מדובר בתוכנות, בוודאי לא רוגלות, ואין בכוחן לעשות דבר באופן עצמאי; ובכל רגע נתון כל משתמש יכול לחסום את השימוש בעוגיות וב-PIXELS או למחוק את אלו שכבר נוצרו ונשמרו (ברובם המכריע של הדפדפנים). זאת, ניתן לעשות באמצעות הגדרות הדפדפן.</p>
+<p>3. יובהר: החברה או צדדים שלישיים המפעילים את העוגיות וה-PIXELS יוכלו לגשת מעת לעת לתוכן שנצבר ועשוי להישמר בשרתיהם.</p>
+<h3>באילו קבצי עוגיות ו-PIXELS החברה משתמשת? ולאילו צרכים?</h3>
+<p>4. החברה משתמשת בקבצי עוגיות לצורך איסוף מידע סטטיסטי, כמו גם לשם שיפור חוויית השימוש באתר; ומשתמשי האתר מתירים זאת.</p>
+<p>5. החברה משתמשת בקבצי עוגיות ו-PIXELS שמקורם בצדדים שלישיים, לרבות שימוש בכלים של חברת GOOGLE וגם שימוש בכלים של חברת META (פייסבוק לשעבר). כלים אלה משמשים להצגת תכנים פרסומיים ולביצוע REMARKETING ברחבי הרשת, באופן שעשוי להיות מותאם להעדפות המשתמשים על בסיס מאפייני פעילותם. בהפעלת כלים אלו, ספקי השירותים החיצוניים עושים שימוש בטכנולוגיות ניטור ואוספים מידע כגון: כתובת IP, מזהים ייחודיים של המכשיר ממנו מתבצעת הגלישה, נתוני פעילות ברשת האינטרנט עמודים שנצפו ומידע נוסף.</p>
+<p>6. בנוסף החברה עשויה לעשות שימוש בקבצי עוגיות של צדדים שלישיים כגון: TABOOLA ו- OUTBRAIN, לצורך יצירת קהלי יעד מותאים וקהלים דומים. שימוש זה מאפשר לחברה להתאים תכנים ופרסומות עבור המשתמשים. השימוש במידע במסגרת זו כפוף לתנאי השימוש ומדיניות הפרטיות של אותם ספקים חיצוניים.</p>
+<p>7. יודגש כי החברה משתמשת – תוך הפעלת נכסיה הדיגיטליים, לרבות אך לא רק אתרים, דפי נחיתה, מערכות דיוור וקמפיינים שיווקיים – באמצעים אוטומטיים שונים לאיסוף, ניתוח ושימור המידע (להלן: "טכנולוגיות ניטור"). וזאת, בפלטפורמות השונות כגון אלו שצוינו, דוגמת META ו-GOOGLE, כמו גם TIKTOK, LINKEDIN, BING, X, PINTREST ועוד. הטכנולוגיות הללו כוללות כאמור קבצי עוגיות ו-PIXELS, וגם SDKS, SCRIPTS, TAGS, WEBBEACONS וכלים דומים המוטמעים בנכסים הדיגיטליים של החברה ובפלטפורמות צד שלישי. התכלית, כאמור, היא שיפור חווית המשתמש, אנליטיקה של ביצועי קמפיינים, התאמה אישית של תוכן ופרסום, שמירה על אבטחת מידה, עמידה בדרישות רגולטוריות ועניינים נוספים הקשורים בפועלה השיווקי והמסחרי-עסקי של החברה.</p>
+<p>8. בהתאם, השימוש באתר עשוי להוביל לפרסומות, הצעות שירותים וכיוצ"ב; ובתוך-כך, גם להפנות לאתרים חיצוניים. מובהר ומודגש כי לחברה אין קשר או אחריות לקבצי העוגיות ול – PIXELS – ומדיניות השימוש בהם – באתרים חיצוניים; ומומלץ למשתמשי האתר לבדוק את מדיניות הפרטיות ותנאי השימוש בכל אתר חיצוני אליו יופנו מכיוון ויכול שבמסגרת הפעילות, עשוי להיאסף מידע ולהיות מעובד גם בידי חברות פרסום. מידע זה עשוי להישמר בשרתיהן ולהיות כפוף כאמור למדיניות הפרטיות שלהן. למידע נוסף ניתן לפנות למדיניות העוגיות של כלל הפלטפורמות שצוינו לעיל.</p>
+<h3>השבתת קבצי עוגיות או מחיקתם:</h3>
+<p>9. משתמשי האתר שאינם מעוניינים לקבל קבצי עוגיות, יכולים – במרבית הדפדפנים – לנהל את השימוש בעוגיות: מחיקה, חסימה או קבלת התראות. עם זאת, מחיקת העוגיות או חסימתן עשויה לפגוע בחווית השימוש ואף למנוע גישה לחלק מהשירותים. המשתמשים מוזמנים לעיין בהוראות ההפעלה של הדפדפן או במסך "העזרה" לקבלת מידע נוסף.</p>
+<p>10. באמצעות הסכמה למדיניות העוגיות ואיסוף המידע כמו גם למדיניות הפרטיות, המשתמשים מאשרים את השימוש בטכנולוגיות הניטור שפורטה בהרחבה במדיניות העוגיות ואיסוף המידע ואת השימוש במידע שנאסף לצורך זיהוי ואפיון פרופיל המשתמש. ככל שאין הסכמה לכך, ניתן לשנות את הגדרות המכשיר והדפדפן כאמור בהתאם להעדפות האישיות.</p>
+<p>בכל הקשור למדיניות העוגיות ואיסוף המידע ניתן לפנות אלינו באמצעות כתובת הדוא"ל הבאה:</p>
+<p>dryonatanleemorclinic@gmail.com</p>
+</template>
+<template id="pol-terms" data-title="תקנון ותנאי שימוש">
+<h3>תנאי שימוש באתר ד"ר יונתן לימור | יולי קליניק</h3>
+<p>ברוכים הבאים לאתר מרפאת ד"ר יונתן לימור, המופעל על ידי יולי קליניק בע"מ, ח.פ. 51661522, דרך מנחם בגין 156 קומה 27 תל-אביב (להלן: "החברה" ו"האתר", בהתאמה). ניתן ליצור קשר עם הקליניקה/החברה בדוא"ל: dryonatanleemorclinic@gmail.com. האתר מציג מידע כללי על ד"ר לימור ועל פעילות החברה. תנאי שימוש אלה מסדירים את הגלישה באתר ואת השימוש בתכניו בלבד.</p>
+<h3>א. כללי ותנאי השימוש באתר</h3>
+<p>השימוש באתר כפוף לתנאים אלה ולדין החל. הגלישה באתר מהווה הסכמה לתנאים; מי שאינו מסכים להם מתבקש להימנע משימוש באתר. האתר הוא אתר תדמית בלבד. לא ניתן לבצע באמצעות האתר רכישה, להזמין טיפול בתשלום או לשלם עבור שירותים. כל התקשרות לקבלת שירות רפואי או בכלל, ככל שתיעשה, תוסדר בנפרד ולא מכוח תנאים אלה או פרסום באתר.</p>
+<p>תנאים אלה חלים על כל משתמש ועל כל שימוש באתר, בכל מכשיר ואמצעי גישה. החברה רשאית לעדכנם מעת לעת באמצעות פרסום נוסח מעודכן באתר; עדכון מהותי יובא לידיעת המשתמשים בדרך סבירה, ככל שהדבר מתאפשר בנסיבות. הנוסח שפורסם באתר במועד השימוש הוא הנוסח החל מאותו מועד ואילך, בכפוף לדין.</p>
+<p>השימוש באתר אינו יוצר כשלעצמו יחסי רופא-מטופל, התחייבות להעניק טיפול, אבחנה רפואית, או מצג בדבר התאמת טיפול לאדם מסוים. פנייה לחברה, ככל שמתאפשרת באמצעות האתר, אינה מבטיחה קבלת מענה במועד מסוים או קבלת שירות רפואי.</p>
+<p>השימוש באתר מותר למטרות אישיות וחוקיות בלבד. אין לעשות באתר או בתכניו שימוש מסחרי, להציגם כמקור מידע מקצועי מוסמך לגבי אדם מסוים, או להשתמש בהם באופן הפוגע בזכויות החברה או צדדים שלישיים, אלא בהסכמה מראש ובכתב או ככל שהדין מתיר.</p>
+<p>חל איסור להתחזות לאחר, למסור פרטים מטעים, לנסות לקבל גישה בלתי מורשית למערכות האתר, לאסוף מידע באמצעים אוטומטיים בניגוד לדין או להוראות החברה, או להשתמש באתר באופן העלול לפגוע בפעילותו, באבטחתו או במשתמשיו.</p>
+<p>אין להעלות או להעביר באמצעות האתר קוד זדוני, הודעות ספאם או תוכן בלתי חוקי, מאיים או הפוגע בפרטיות או בזכויות של אחרים. החברה רשאית לנקוט צעדים סבירים להגנת האתר, לרבות הגבלת גישה במקרים של שימוש אסור או חשש סביר לפגיעה, בכפוף לדין.</p>
+<p>החברה רשאית לשנות, לעדכן, להשהות או להפסיק את פעילות האתר, כולו או חלקו, מעת לעת, וכן לתקן או להסיר תכנים. אין התחייבות לזמינות רציפה או לכך שהאתר יפעל ללא תקלות, והכול בכפוף לחובותיה של החברה לפי דין.</p>
+<p>החברה רשאית להגביל או לחסום גישה לאתר כאשר יש יסוד סביר לחשש לשימוש בלתי חוקי, להפרת תנאים אלה או לפגיעה באתר, במשתמשיו או בצדדים שלישיים. ככל שהנסיבות והדין מחייבים או מאפשרים, תינתן הודעה מתאימה.</p>
+<h3>ב. המידע באתר, הסתמכות והגבלת אחריות</h3>
+<p>9. המידע באתר, לרבות תיאורי טיפולים, תמונות, מאמרים, המלצות ותוצאות לדוגמה, ככל שיופיעו, נועד למידע כללי בלבד. החברה משתדלת להציג מידע מדויק ומעודכן, אך הוא עלול להיות חלקי, לא מעודכן או לכלול טעויות ואי-דיוקים. תוצאות טיפול, ככל שיוצגו, משתנות מאדם לאדם ואינן משמשות הבטחה כלשהי לתוצאה. אין להסתמך על מידע באתר לצורך החלטה רפואית אישית מבלי להיוועץ בגורם רפואי מוסמך המכיר את נסיבות המקרה. קישורים לאתרים חיצוניים, ככל שיופיעו, אינם מעידים על אישור לתוכנם, והחברה אינה שולטת בהם.</p>
+<p>10. התכנים באתר אינם ייעוץ רפואי, אבחון, המלצה לטיפול או תחליף לבדיקה ולהתייעצות אישית עם רופא או איש מקצוע רפואי מוסמך. אין להתחיל, לשנות או להפסיק טיפול רפואי בהסתמך על האתר. בכל מצב רפואי דחוף יש לפנות ללא דיחוי לשירותי רפואה דחופה או למוקד החירום המתאים, ולא להמתין למענה דרך האתר. בכפוף להוראות הדין שאין להתנות עליהן, לרבות חוק החוזים האחידים, התשמ"ג-1982, החברה וד"ר לימור לא יישאו באחריות לנזק שנגרם עקב הסתמכות בלתי מבוקרת על מידע כללי באתר, שימוש אסור בו או תקלה שמקורה בגורם שאינו בשליטתם הסבירה. אין באמור כדי לגרוע מאחריות שלא ניתן להגביל לפי דין, ובפרט מאחריות בקשר לטיפול רפואי שניתן בפועל.</p>
+<h3>ג. קניין רוחני</h3>
+<p>11. הזכויות באתר ובתכניו, לרבות טקסטים, צילומים, עיצוב, סמלים, שמות מסחריים וקוד, שייכות לחברה או לבעלי זכויות שהרשו את השימוש בהם, לפי העניין. אין בפרסום התכנים באתר כדי להעניק למשתמש רישיון או זכות בהם, למעט רשות מוגבלת לעיין בהם לשימוש אישי וחוקי, בכפוף לדין.</p>
+<p>12. אין להעתיק, לשכפל, להפיץ, לפרסם, לשנות, ליצור יצירה נגזרת או לעשות שימוש מסחרי באתר או בתכניו ללא הרשאה מראש ובכתב מבעל הזכויות, אלא ככל שהדבר מותר במפורש לפי דין. אין להסיר סימוני זכויות או להציג תוכן מן האתר באופן היוצר מצג מטעה לגבי מקורו או לגבי קשר לד"ר לימור או לחברה.</p>
+<h3>ד. פרטיות ואבטחת מידע</h3>
+<p>מידע אישי הנמסר לחברה, ככל שקיימת אפשרות לפנות אליה דרך האתר, יטופל בהתאם לדין החל ולמדיניות הפרטיות המפורסמת באתר. מומלץ שלא לשלוח באמצעות טופס פנייה או אמצעי קשר באתר מידע רפואי. החברה נוקטת אמצעי אבטחה סבירים בהתחשב באופי האתר והמידע, אך אין אפשרות להבטיח אבטחה מוחלטת של תקשורת מקוונת. הוראות אלה משלימות את ההוראות במדיניות הפרטיות.</p>
+<h3>ה. דין וסמכות שיפוט</h3>
+<p>על תנאים אלה ועל השימוש באתר יחולו דיני מדינת ישראל. מחלוקת הנוגעת לתנאים אלה תידון בפני בית המשפט המוסמך על פי כללי הסמכות העניינית והמקומית שבדין. אם הוראה מהוראות התנאים תיקבע כבלתי תקפה או בלתי אכיפה, לא יהיה בכך כדי לפגוע ביתר הוראותיהם, ככל שניתן לקיימן בנפרד.</p>
+</template>
+<template id="pol-access" data-title="הצהרת נגישות">
+<p>יולי קליניק בע"מ (להלן: "החברה"), המפעילה את אתר האינטרנט של מרפאת ד"ר יונתן לימור, עושה כל מאמץ לספק ללקוחותיה ולציבור הרחב נגישות לאתר, בצורה שוויונית ומכובדת, בהתאם לחוק שוויון זכויות לאנשים עם מוגבלות, התשנ"ח-1998 (להלן: "החוק") ולחקיקת-המשנה שהותקנה מכוחו.</p>
+<p>בהתאם, להלן הסדרי הנגישות לידיעת הגולשים:</p>
+<h3>אתר האינטרנט והפלטפורמות המקוונות:</h3>
+<p>1. החברה פועלת להנגשת אתר האינטרנט שהיא מפעילה, כדי לאפשר, ככל הניתן ובאופן שוויוני ומכובד, לבעלי מוגבלויות, לאזרחים ותיקים ולכלל הגולשים לעיין במידע ולעשות שימוש בשירותי האתר.</p>
+<p>2. החברה פועלת לכך שהאתר יעמוד בדרישות תקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע"ג-2013, וההתאמות באתר בוצעו, ככל הניתן, בהתאם לת"י 5568 לנגישות תכנים באינטרנט ברמה AA ועל פי עקרונות WCAG 2.0. השימוש באתר נבדק בדפדפנים נפוצים, ובפרט בדפדפן Chrome.</p>
+<p>3. האתר כולל, בין היתר, מבנה סמנטי עבור טכנולוגיות מסייעות ותמיכה בדפוסי השימוש המקובלים להפעלה באמצעות מקלדת, בעזרת מקשי החיצים, ENTER ו-ESC, לשם יציאה מתפריטים וחלונות. נוסף על כך, באתר מוטמע תוסף נגישות המופיע בצורת סרגל כלים המסומן בסמליל כיסא גלגלים. התוסף מאפשר, בין היתר, להגדיל או להקטין את הטקסט, לשנות את גווני התצוגה ואת הגדרות הצבע, הבהירות והניגודיות, לנווט באמצעות המקלדת, לשנות את הגופן, לסמן קישורים ולאפס את הגדרות הנגישות. תוסף זה מהווה כלי עזר נוסף בלבד, לצד התאמות הנגישות המובנות באתר.</p>
+<p>4. האתר מותאם, ככל הניתן, לתצוגה בדפדפנים הנפוצים ולשימוש במכשירים ניידים ובטלפונים חכמים. ייתכנו הבדלים באופן התצוגה או השימוש בין דפדפנים, מערכות הפעלה וסוגי מכשירים שונים.</p>
+<p>5. בעבור חווית גלישה אופטימלית עם תוכנת הקראת מסך, מומלץ להשתמש בתוכנת NVDA מעודכנת. מדובר בתוכנה מסוג קורא מסך אשר מאפשרת לליקוי ראייה או לאנשים המתקשים לקרוא את הטקסט הכתוב על גבי מסך מחשב, לקבל תיאור קולי או באמצעות כתב ברייל לגבי כל מה שמצוי על גבי צג המחשב.</p>
+<h3>נגישות פיזית בסניף:</h3>
+<p>6. לחברה סניף לקבלת קהל בדרך מנחם בגין 156, תל-אביב, קומה 27, במגדל משרדים נגיש. הסדרי הנגישות הפיזית למגיעים לסניף הם אלה: כניסה והגעה לסניף: הגישה לסניף היא דרך מגדל המשרדים; הסניף נמצא בקומה 27, וההגעה לקומה מתבצעת באמצעות מעליות נגישות. ניתן להגיע מחניית הנכים בחניון הבניין ועד לקליניקה באמצעות כיסא גלגלים. חניה: בחניון הבניין קיימת חניית נכים למגיעים ברכב. שירותים: בקומה 27 קיימים שירותי נכים. הסניף משמש לקבלת קהל בקומה 27, שבה מצויים גם השירותים הנגישים.</p>
+<p>7. בכל הנוגע לענייני נגישות, ובכלל, ניתן לפנות אלינו בדוא"ל Dryonatanleemorclinic@gmail.com ובטלפון: 054-8682445. אחראית הנגישות בחברה היא גב' ליאור חולי. לצורך טיפול יעיל בפנייה, מומלץ לציין את שם הפונה, דרכי ההתקשרות עמו, תיאור התקלה, הפעולה שניסו לבצע וקישור לעמוד הרלוונטי, ככל שניתן. החברה תבחן כל פנייה ותשיב בתוך זמן סביר.</p>
+<p>8. החברה ממשיכה לפעול באופן שוטף לשיפור נגישות שירותיה והאתר. כל פנייה או הצעה לשיפור נבחנת לגופה, והחברה תפעל, ככל הניתן, לאיתור ולתיקון ליקויי נגישות שיימצאו.</p>
+</template>
+<div class="pmodal" id="pmodal" role="dialog" aria-modal="true" aria-labelledby="ptitle">
+  <div class="pbox"><div class="phead"><h2 id="ptitle"></h2><button id="pclose" aria-label="סגירה">✕</button></div><div class="pbody" id="pbody" tabindex="0"></div></div>
+</div>
+<div class="cookie" id="cookie" role="region" aria-label="הודעת עוגיות">
+  <p>אנו משתמשים בקובצי Cookie כדי לשפר את חוויית הגלישה שלך באתר. על-ידי המשך השימוש באתר, אתה מסכים לשימוש שלנו בקובצי Cookie. <a data-pol="cookies" href="#">מדיניות עוגיות</a> · <a data-pol="privacy" href="#">מדיניות פרטיות</a></p>
+  <div class="cbtns"><button class="rej" id="ckRej">דחה הכל</button><button class="acc" id="ckAcc">קבל הכל</button></div>
+</div>
+<button class="a11y-btn" id="a11yBtn" aria-label="תפריט נגישות" aria-expanded="false" aria-controls="a11yPanel"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="3.6" r="2" fill="currentColor"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M10 7.5v6h5l2.5 5M10 10.5h5"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M7.8 11.2a5.2 5.2 0 1 0 6.6 7.3"/></svg></button>
+<div class="a11y-panel" id="a11yPanel" role="dialog" aria-label="הגדרות נגישות">
+  <h2>הגדרות נגישות</h2>
+  <div class="a11y-grid">
+    <button data-a="bigger" aria-pressed="false">הגדלת טקסט</button>
+    <button data-a="smaller" aria-pressed="false">הקטנת טקסט</button>
+    <button data-a="contrast" aria-pressed="false">ניגודיות גבוהה</button>
+    <button data-a="gray" aria-pressed="false">גווני אפור</button>
+    <button data-a="links" aria-pressed="false">הדגשת קישורים</button>
+    <button data-a="font" aria-pressed="false">גופן קריא</button>
+    <button data-a="still" aria-pressed="false">עצירת אנימציות</button>
+    <button data-a="cursor" aria-pressed="false">סמן גדול</button>
+  </div>
+  <div class="row"><button class="reset" id="a11yReset">איפוס</button><button class="stmt" data-pol="access">הצהרת נגישות</button></div>
+</div>
 <div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="תצוגת תמונה"><button id="lbClose" aria-label="סגירה">✕</button><img alt=""></div>
 
 <script>
@@ -646,10 +805,50 @@ footer a:hover{color:var(--blush)}
   document.getElementById('tNext').onclick=()=>tr.scrollBy({left:-step(),behavior:'smooth'});
   document.getElementById('tPrev').onclick=()=>tr.scrollBy({left:step(),behavior:'smooth'});
 
+
+  // ---------- policies modal ----------
+  const pm=document.getElementById('pmodal'),pt=document.getElementById('ptitle'),pb=document.getElementById('pbody');
+  let lastFocus=null;
+  const openPol=k=>{const t=document.getElementById('pol-'+k);if(!t)return;lastFocus=document.activeElement;pt.textContent=t.dataset.title;pb.innerHTML=t.innerHTML;pb.scrollTop=0;pm.classList.add('open');document.body.style.overflow='hidden';document.getElementById('pclose').focus()};
+  const closePol=()=>{pm.classList.remove('open');document.body.style.overflow='';if(lastFocus)lastFocus.focus()};
+  document.addEventListener('click',e=>{const a=e.target.closest('[data-pol]');if(a){e.preventDefault();openPol(a.dataset.pol)}});
+  document.getElementById('pclose').onclick=closePol;
+  pm.addEventListener('click',e=>{if(e.target===pm)closePol()});
+
+  // ---------- cookie banner ----------
+  const ck=document.getElementById('cookie');
+  const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+  if(!store.get('cookieConsent'))ck.classList.add('show');
+  const setConsent=v=>{store.set('cookieConsent',v);ck.classList.remove('show')};
+  document.getElementById('ckAcc').onclick=()=>setConsent('all');
+  document.getElementById('ckRej').onclick=()=>setConsent('necessary');
+  document.getElementById('cookieSettings').onclick=e=>{e.preventDefault();ck.classList.add('show')};
+
+  // ---------- accessibility widget ----------
+  const ab=document.getElementById('a11yBtn'),ap=document.getElementById('a11yPanel'),root=document.documentElement;
+  const toggleA=o=>{ap.classList.toggle('open',o);ab.setAttribute('aria-expanded',o)};
+  ab.onclick=()=>toggleA(!ap.classList.contains('open'));
+  let st={};try{st=JSON.parse(store.get('a11y')||'{}')}catch(e){st={}}
+  const apply=()=>{
+    const z=st.zoom||1;document.body.style.zoom=z===1?'':z;
+    ['contrast','gray','links','font','still','cursor'].forEach(k=>{root.classList.toggle('a11y-'+k,!!st[k]);const b=ap.querySelector('[data-a="'+k+'"]');if(b)b.setAttribute('aria-pressed',!!st[k])});
+    store.set('a11y',JSON.stringify(st));
+  };
+  ap.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{
+    const a=b.dataset.a;
+    if(a==='bigger')st.zoom=Math.min(1.5,Math.round(((st.zoom||1)+.1)*10)/10);
+    else if(a==='smaller')st.zoom=Math.max(.8,Math.round(((st.zoom||1)-.1)*10)/10);
+    else st[a]=!st[a];
+    apply();
+  });
+  document.getElementById('a11yReset').onclick=()=>{st={};apply()};
+  apply();
+  addEventListener('keydown',e=>{if(e.key==='Escape'){if(pm.classList.contains('open'))closePol();toggleA(false)}});
+
   // form -> WhatsApp
   document.getElementById('cform').addEventListener('submit',e=>{
     e.preventDefault();const f=e.target.elements;
-    const txt=`שלום, אשמח לתאם שיחת ייעוץ 🌸\nשם: ${f.name.value}\nטלפון: ${f.phone.value}\nטיפול: ${f.treat.value}${f.msg.value?`\nהודעה: ${f.msg.value}`:''}`;
+    const txt=`שלום, אשמח לתאם שיחת ייעוץ 🌸\nשם: ${f.name.value}\nטלפון: ${f.phone.value}\nטיפול: ${f.treat.value}${f.msg.value?`\nהודעה: ${f.msg.value}`:''}\nאישור קבלת דיוור פרסומי: ${f.marketing.checked?'כן':'לא'}`;
     window.open('https://wa.me/972548682445?text='+encodeURIComponent(txt),'_blank','noopener');
   });
 })();
