@@ -317,6 +317,20 @@ footer a:hover{color:var(--blush)}
   .tcard.feature{grid-column:auto;grid-row:auto;min-height:440px;padding:34px 28px}
   .tcard{min-height:auto}
   .tcta{grid-column:auto;padding:30px 26px}
+  .tgrid{gap:12px}
+  .tcard:not(.feature){padding:22px 22px 20px}
+  .tcard:not(.feature) h3{font-size:1.3rem;margin:6px 0 6px}
+  .tcard:not(.feature) .more{display:none}
+  .tcard:not(.feature) .tnum{position:absolute;top:22px;left:22px}
+  .why-grid{gap:16px;margin-top:40px}
+  .why-item{padding:30px 24px}
+  .why-item .num{font-size:3.2rem}
+  .steps{grid-template-columns:1fr 1fr;gap:34px 0;margin-top:44px}
+  .step{padding:0 8px}
+  .step .dot{width:56px;height:56px;margin-bottom:14px}
+  .step p{font-size:.9rem}
+  .hero-visual{max-width:320px}
+  section{padding:72px 0}
   .ggrid{grid-template-columns:repeat(2,1fr);gap:10px}
   .team-grid{gap:16px}
   .doc h3{font-size:1.2rem}.doc .role{font-size:.85rem}
@@ -324,7 +338,6 @@ footer a:hover{color:var(--blush)}
   .tq{flex-basis:88%}
   .hero-trust{gap:22px}
   .f-grid{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr}
   .float-card{padding:12px 14px;font-size:.82rem}.float-card .ic{width:36px;height:36px}
   .logo img{height:38px}
 }
@@ -395,7 +408,7 @@ footer a:hover{color:var(--blush)}
       <div class="ring" aria-hidden="true"></div>
       <div class="arch"><img src="img/hero.webp" alt="מראה טבעי ורענן לאחר טיפול אסתטי" width="1126" height="755" fetchpriority="high"></div>
       <div class="float-card fc-2"><span class="ic"><svg><use href="#i-spark"/></svg></span><div><b>תוצאה טבעית</b>עדינה ומדויקת</div></div>
-      <div class="float-card fc-1"><span class="ic"><svg><use href="#i-heart"/></svg></span><div><span class="stars">★★★★★</span><b>"הגשים לי חלום"</b>ענבר מ.</div></div>
+      <div class="float-card fc-1"><span class="ic"><svg><use href="#i-heart"/></svg></span><div><b>״הגשים לי חלום״</b>ענבר מ.</div></div>
     </div>
   </div>
 </section>
@@ -419,7 +432,7 @@ footer a:hover{color:var(--blush)}
       <span class="eyebrow rv">נעים להכיר</span>
       <h2 class="rv d1">רפואה אסתטית שמתחילה<br>ב<em>הקשבה</em></h2>
       <p class="rv d2">ד״ר יונתן לימור הוא בוגר בית הספר לרפואה באוניברסיטת תל אביב, ביצע את הסטאז׳ בבית החולים תל השומר, ונחשב לאחד הרופאים המובילים בתחום הרפואה האסתטית, עם דגש על אמינות ומקצועיות ללא פשרות.</p>
-      <p class="rv d2">ד״ר לימור מקפיד להשתלם אצל רופאים מובילים בעולם ולהתעדכן בטכניקות החדשניות ביותר. כל טיפול בקליניקה נבחן לעומק על ידי ד״ר לימור עצמו, כדי להבטיח איכות ובטיחות מרביות.</p>
+      <p class="rv d2">ד״ר יונתן לימור מקפיד להשתלם אצל רופאים מובילים בעולם ולהתעדכן בטכניקות החדשניות ביותר. כל טיפול בקליניקה נבחן לעומק על ידו באופן אישי, כדי להבטיח איכות ובטיחות מרביות.</p>
       <div class="creds rv d3">
         <div class="cred"><svg><use href="#i-cap"/></svg><div><b>אוניברסיטת תל אביב</b>בית הספר לרפואה</div></div>
         <div class="cred"><svg><use href="#i-hosp"/></svg><div><b>תל השומר</b>סטאז׳ במרכז הרפואי</div></div>
@@ -427,7 +440,7 @@ footer a:hover{color:var(--blush)}
         <div class="cred"><svg><use href="#i-shield"/></svg><div><b>בטיחות מעל הכול</b>כל טיפול נבחן אישית</div></div>
       </div>
       <blockquote class="quote rv">״הדבר החשוב ביותר עבורי הוא לתאם ציפיות נכונות עם כל מטופל ומטופלת, עוד לפני שמתחילים.״</blockquote>
-      <a class="btn btn-dark rv" href="#contact">לשיחת ייעוץ עם ד״ר לימור <svg><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-dark rv" href="#contact">לשיחת ייעוץ עם ד״ר יונתן לימור <svg><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 </section>
@@ -460,7 +473,7 @@ footer a:hover{color:var(--blush)}
       <a href="#contact" class="tcard rv d2"><span class="tnum">08</span><h3>מילוי רקות</h3><p>מילוי בחומצה היאלורונית שמחזיר נפח לאזור הרקות ומאזן את פרופורציות הפנים.</p><span class="more">לפרטים <svg><use href="#i-arrow"/></svg></span></a>
       <a href="#contact" class="tcard rv d3"><span class="tnum">09</span><h3>מילוי קמטי הבעה</h3><p>טיפול בקמטי מריונטה ובקמטי הצחוק, למראה חלק, רך וצעיר יותר.</p><span class="more">לפרטים <svg><use href="#i-arrow"/></svg></span></a>
       <a href="#contact" class="tcard rv"><span class="tnum">10</span><h3>חיוך חושף חניכיים</h3><p>טיפול Gummy Smile לחיוך מאוזן, בלי חשיפת יתר של החניכיים.</p><span class="more">לפרטים <svg><use href="#i-arrow"/></svg></span></a>
-      <div class="tcta rv d1"><div><h3>לא בטוחה מה מתאים לך?</h3><p>בשיחת ייעוץ אישית ד״ר לימור יבחן איתך את תווי הפנים ויתאים לך את הטיפול הנכון, בכנות וללא התחייבות.</p></div><a class="btn btn-dark" href="#contact">לתיאום שיחת ייעוץ <svg><use href="#i-arrow"/></svg></a></div>
+      <div class="tcta rv d1"><div><h3>לא בטוחה מה מתאים לך?</h3><p>בשיחת ייעוץ אישית ד״ר יונתן לימור יבחן איתך את תווי הפנים ויתאים לך את הטיפול הנכון, בכנות וללא התחייבות.</p></div><a class="btn btn-dark" href="#contact">לתיאום שיחת ייעוץ <svg><use href="#i-arrow"/></svg></a></div>
     </div>
   </div>
 </section>
@@ -504,7 +517,7 @@ footer a:hover{color:var(--blush)}
       <figure class="gitem rv d2" data-c="lips"><img src="img/gallery/g7.webp" alt="עיצוב שפתיים Flat Lips, לפני ואחרי" decoding="async"><figcaption>Flat Lips</figcaption></figure>
       <figure class="gitem rv d3" data-c="eyes"><img src="img/gallery/g8.webp" alt="מילוי שקעי עיניים, לפני ואחרי" decoding="async"><figcaption>שקעי עיניים</figcaption></figure>
     </div>
-    <p class="ba-note">* התוצאות משתנות מאדם לאדם. התמונות מוצגות באישור המטופלים.</p>
+    <p class="ba-note">* התוצאות משתנות מאדם לאדם.</p>
   </div>
 </section>
 
@@ -536,14 +549,14 @@ footer a:hover{color:var(--blush)}
       </div>
     </div>
     <div class="t-track" id="tTrack">
-      <article class="tq"><div class="mark">“</div><p>יחס מאד חם ומאיר פנים, טיפול מושלם ומקצועי מעל לכל ספק. ד״ר לימור מאד קשוב ואמפתי, חשובה לו טובת הלקוחה ולא הכסף. מייעץ ומטפל מתוך אכפתיות באמת מוחלטת. אני לא פגשתי עדיין רופא כזה מקצועי בתחום.</p><div class="who"><span class="av">ר</span><div><b>רוני מ.</b><span class="stars">★★★★★</span></div></div></article>
-      <article class="tq"><div class="mark">“</div><p>אהבתי את הכנות של ד״ר יונתן, הוא לא עשה לי פיסול אף כי ראה שאין צורך, ללא ספק שרופא אחר היה לוקח כסף ונענה לבקשתי. יונתן מקצועי, שירותי מאוד ואמין. תודה רבה! תצליח!!!!!</p><div class="who"><span class="av">ל</span><div><b>ליטל ר.</b><span class="stars">★★★★★</span></div></div></article>
-      <article class="tq"><div class="mark">“</div><p>ד"ר יונתן מדהים, סבלני, רגוע ומקצוען!! אחרי אינסוף המלצות, הגעתי ואני מצטערת שלא באתי קודם!! הגשים לי חלום. אין ספק שנפגש עוד! תודה רבה 😍🥰</p><div class="who"><span class="av">ע</span><div><b>ענבר מ.</b><span class="stars">★★★★★</span></div></div></article>
-      <article class="tq"><div class="mark">“</div><p>הרופא מחייך, נחמד מאוד, מסביר הכול לאט לאט, מזריק באופן לא כואב ועושה שפתיים הכי יפות וטבעיות בעולם! ראיתי תמונות של כמעט כל רופאי ישראל וחו״ל ולא ראיתי כמו העבודה שלכם. ליאור המזכירה מקסימה, חייכנית, מסבירה, מרגיעה ועונה להודעות מהר.</p><div class="who"><span class="av">מ</span><div><b>מרים ס.</b><span class="stars">★★★★★</span></div></div></article>
-      <article class="tq"><div class="mark">“</div><p>האווירה בקליניקה מאוד נעימה. דר יונתן מאוד קשוב. הרגשתי כמה חשוב היה לו להשיג את התוצאה שרציתי והיה מאוד סבלני לכל בקשותיי.</p><div class="who"><span class="av">ל</span><div><b>לי ז.</b><span class="stars">★★★★★</span></div></div></article>
-      <article class="tq"><div class="mark">“</div><p>בזמן שישבתי אצל הרופא, הוסבר לי התהליך בצורה נעימה. הרופא משרה אווירת רוגע ועונה על כל שאלה בצורה עניינית ומובנת. לגמרי נפתח לי עולם חדש.</p><div class="who"><span class="av">נ</span><div><b>ניצן ח.</b><span class="stars">★★★★★</span></div></div></article>
-      <article class="tq"><div class="mark">“</div><p>ד״ר יונתן מקסים שאין דברים כאלה. חששתי בהתחלה מהכאב אבל מהר מאוד הבנתי שאני בידיים טובות. ממליצה בחום!!❤️🙏🏼</p><div class="who"><span class="av">ל</span><div><b>ליאור נ.</b><span class="stars">★★★★★</span></div></div></article>
-      <article class="tq"><div class="mark">“</div><p>אהבתי מאוד את היחס האישי, מקצועיות ברמה מאוד גבוהה, וכמובן התוצאה הסופית שיצאה מושלמת ואני מאוד מרוצה!</p><div class="who"><span class="av">ל</span><div><b>לינוי ב.</b><span class="stars">★★★★★</span></div></div></article>
+      <article class="tq"><div class="mark">“</div><p>יחס מאד חם ומאיר פנים, טיפול מושלם ומקצועי מעל לכל ספק. ד״ר יונתן לימור מאד קשוב ואמפתי, חשובה לו טובת הלקוחה ולא הכסף. מייעץ ומטפל מתוך אכפתיות באמת מוחלטת. אני לא פגשתי עדיין רופא כזה מקצועי בתחום.</p><div class="who"><span class="av">ר</span><div><b>רוני מ.</b></div></div></article>
+      <article class="tq"><div class="mark">“</div><p>אהבתי את הכנות של ד״ר יונתן, הוא לא עשה לי פיסול אף כי ראה שאין צורך, ללא ספק שרופא אחר היה לוקח כסף ונענה לבקשתי. יונתן מקצועי, שירותי מאוד ואמין. תודה רבה! תצליח!!!!!</p><div class="who"><span class="av">ל</span><div><b>ליטל ר.</b></div></div></article>
+      <article class="tq"><div class="mark">“</div><p>ד"ר יונתן מדהים, סבלני, רגוע ומקצוען!! אחרי אינסוף המלצות, הגעתי ואני מצטערת שלא באתי קודם!! הגשים לי חלום. אין ספק שנפגש עוד! תודה רבה 😍🥰</p><div class="who"><span class="av">ע</span><div><b>ענבר מ.</b></div></div></article>
+      <article class="tq"><div class="mark">“</div><p>הרופא מחייך, נחמד מאוד, מסביר הכול לאט לאט, מזריק באופן לא כואב ועושה שפתיים הכי יפות וטבעיות בעולם! ראיתי תמונות של כמעט כל רופאי ישראל וחו״ל ולא ראיתי כמו העבודה שלכם. ליאור המזכירה מקסימה, חייכנית, מסבירה, מרגיעה ועונה להודעות מהר.</p><div class="who"><span class="av">מ</span><div><b>מרים ס.</b></div></div></article>
+      <article class="tq"><div class="mark">“</div><p>האווירה בקליניקה מאוד נעימה. דר יונתן מאוד קשוב. הרגשתי כמה חשוב היה לו להשיג את התוצאה שרציתי והיה מאוד סבלני לכל בקשותיי.</p><div class="who"><span class="av">ל</span><div><b>לי ז.</b></div></div></article>
+      <article class="tq"><div class="mark">“</div><p>בזמן שישבתי אצל הרופא, הוסבר לי התהליך בצורה נעימה. הרופא משרה אווירת רוגע ועונה על כל שאלה בצורה עניינית ומובנת. לגמרי נפתח לי עולם חדש.</p><div class="who"><span class="av">נ</span><div><b>ניצן ח.</b></div></div></article>
+      <article class="tq"><div class="mark">“</div><p>ד״ר יונתן מקסים שאין דברים כאלה. חששתי בהתחלה מהכאב אבל מהר מאוד הבנתי שאני בידיים טובות. ממליצה בחום!!❤️🙏🏼</p><div class="who"><span class="av">ל</span><div><b>ליאור נ.</b></div></div></article>
+      <article class="tq"><div class="mark">“</div><p>אהבתי מאוד את היחס האישי, מקצועיות ברמה מאוד גבוהה, וכמובן התוצאה הסופית שיצאה מושלמת ואני מאוד מרוצה!</p><div class="who"><span class="av">ל</span><div><b>לינוי ב.</b></div></div></article>
     </div>
   </div>
 </section>
@@ -597,7 +610,7 @@ footer a:hover{color:var(--blush)}
       </div>
       <div><h4>טיפולים</h4><ul><li><a href="#treatments">עיצוב שפתיים</a></li><li><a href="#treatments">בוטוקס</a></li><li><a href="#treatments">פיסול קו לסת</a></li><li><a href="#treatments">סקין בוסטר</a></li><li><a href="#treatments">מילוי שקעי עיניים</a></li></ul></div>
       <div><h4>ניווט</h4><ul><li><a href="#about">אודות</a></li><li><a href="#gallery">לפני ואחרי</a></li><li></li><li><a href="#reviews">המלצות</a></li><li><a href="#contact">צור קשר</a></li></ul></div>
-      <div><h4>צור קשר</h4><ul><li>מנחם בגין 156, ק׳ 27, תל אביב</li><li><a href="tel:0548682445" dir="ltr">054-868-2445</a></li><li><a href="mailto:dryonatanleemor@gmail.com">dryonatanleemor@gmail.com</a></li></ul></div>
+      <div><h4>צור קשר</h4><ul><li>מנחם בגין 156, קומה 27, תל אביב</li><li><a href="tel:0548682445" dir="ltr">054-868-2445</a></li><li><a href="mailto:dryonatanleemor@gmail.com">dryonatanleemor@gmail.com</a></li></ul></div>
     </div>
     <div class="f-bottom"><span>© כל הזכויות שמורות לד״ר יונתן לימור</span><span><a href="https://www.dryonatanleemor.co.il/accessibility/">הצהרת נגישות</a> · <a href="https://www.dryonatanleemor.co.il/%d7%9e%d7%93%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%a4%d7%a8%d7%98%d7%99%d7%95%d7%aa/">מדיניות פרטיות</a> · <a href="https://www.dryonatanleemor.co.il/%d7%aa%d7%a7%d7%a0%d7%95%d7%9f/">תקנון</a></span></div>
   </div>
