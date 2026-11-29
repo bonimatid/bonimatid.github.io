@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>רויאל מן | Royal Man – חליפות חתן ברמת גן</title>
+<meta name="description" content="רויאל מן – מותג אופנת גברים מוביל עם ניסיון של למעלה מ-20 שנה. חליפות חתן, חליפות פשתן ואופנת ערב. ז'בוטינסקי 1, רמת גן.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d0c0a; --bg2:#15130f; --card:#1b1812; --line:#2e2a20;
+  --gold:#c9a55a; --gold2:#e8cf8f; --text:#f3eee3; --muted:#a89f8c;
+  --wa:#25d366;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Heebo,system-ui,sans-serif;line-height:1.7;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Frank Ruhl Libre",serif;line-height:1.2}
+.gold{background:linear-gradient(100deg,var(--gold),var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s;padding:16px 0}
+nav.solid{background:rgba(13,12,10,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 0}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-family:"Frank Ruhl Libre",serif;font-weight:900;font-size:1.5rem;letter-spacing:.04em}
+.logo small{display:block;font-family:Heebo;font-weight:300;font-size:.62rem;letter-spacing:.35em;color:var(--muted);margin-top:-4px}
+.links{display:flex;gap:26px;font-size:.95rem}
+.links a{color:var(--muted);transition:.2s}.links a:hover{color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:500;transition:.25s;cursor:pointer;border:0;font-size:1rem}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a1408}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(201,165,90,.35)}
+.btn-ghost{border:1px solid var(--gold);color:var(--gold2)}
+.btn-ghost:hover{background:rgba(201,165,90,.1)}
+.btn-wa{background:var(--wa);color:#06290f}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(37,211,102,.35)}
+.btn svg{width:20px;height:20px;flex:none}
+nav .btn{padding:10px 20px;font-size:.9rem}
+
+/* hero */
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;position:relative;padding:120px 0 80px;
+  background:
+   radial-gradient(ellipse at 50% 0%,rgba(201,165,90,.18),transparent 60%),
+   radial-gradient(ellipse at 80% 100%,rgba(201,165,90,.08),transparent 50%),
+   var(--bg)}
+.hero::before{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(90deg,transparent 0 80px,rgba(201,165,90,.035) 80px 81px);pointer-events:none}
+.eyebrow{display:inline-block;border:1px solid var(--line);color:var(--gold2);padding:6px 18px;border-radius:999px;font-size:.85rem;letter-spacing:.12em;margin-bottom:26px}
+.hero h1{font-size:clamp(2.6rem,7vw,5.4rem);font-weight:900;margin-bottom:18px}
+.hero p.lead{font-size:clamp(1.05rem,2.2vw,1.35rem);color:var(--muted);max-width:640px;margin:0 auto 38px;font-weight:300}
+.cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.stats{display:flex;justify-content:center;gap:clamp(24px,6vw,70px);margin-top:64px;flex-wrap:wrap}
+.stat b{display:block;font-family:"Frank Ruhl Libre";font-size:2.4rem;color:var(--gold2)}
+.stat span{color:var(--muted);font-size:.9rem}
+.scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);color:var(--muted);font-size:.8rem;animation:bob 2s infinite}
+@keyframes bob{50%{transform:translate(-50%,8px)}}
+
+section{padding:100px 0}
+.head{text-align:center;max-width:680px;margin:0 auto 56px}
+.head .tag{color:var(--gold);letter-spacing:.3em;font-size:.8rem;display:block;margin-bottom:10px}
+.head h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:14px}
+.head p{color:var(--muted)}
+
+/* about */
+.about{background:var(--bg2)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-visual{aspect-ratio:4/5;border-radius:20px;position:relative;overflow:hidden;border:1px solid var(--line);
+  background:linear-gradient(160deg,#241f15,#0d0c0a)}
+.about-visual .mono{position:absolute;inset:0;display:grid;place-items:center;font-family:"Frank Ruhl Libre";font-size:9rem;font-weight:900;opacity:.9}
+.about-visual .badge{position:absolute;bottom:24px;right:24px;left:24px;background:rgba(13,12,10,.85);border:1px solid var(--line);border-radius:14px;padding:18px;backdrop-filter:blur(6px)}
+.about-visual .badge b{color:var(--gold2);font-size:1.1rem}
+.about h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:20px}
+.about p{color:var(--muted);margin-bottom:16px;font-size:1.05rem}
+.checks{list-style:none;margin:26px 0 32px;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:center}
+.checks li::before{content:"✦";color:var(--gold)}
+
+/* services */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:34px 28px;transition:.3s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px);border-color:var(--gold)}
+.card .ic{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;background:rgba(201,165,90,.1);color:var(--gold2);font-size:1.6rem;margin-bottom:20px}
+.card h3{font-size:1.4rem;margin-bottom:10px}
+.card p{color:var(--muted);font-size:.97rem}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.step{text-align:center;padding:20px}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:62px;height:62px;margin:0 auto 18px;border-radius:50%;border:1px solid var(--gold);font-family:"Frank Ruhl Libre";font-size:1.6rem;color:var(--gold2)}
+.step h3{font-size:1.2rem;margin-bottom:8px}
+.step p{color:var(--muted);font-size:.93rem}
+
+/* reviews */
+.reviews{background:var(--bg2)}
+.score{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:20px;flex-wrap:wrap}
+.score .num{font-family:"Frank Ruhl Libre";font-size:3rem;color:var(--gold2);line-height:1}
+.stars{color:var(--gold2);letter-spacing:3px;font-size:1.2rem}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column}
+.rev .q{font-family:"Frank Ruhl Libre";font-size:3.4rem;color:var(--gold);line-height:.6;height:28px}
+.rev p{color:var(--text);opacity:.9;flex:1;margin:10px 0 20px}
+.rev .who{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:16px}
+.rev .av{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--gold),#7a6230);display:grid;place-items:center;color:#1a1408;font-weight:700}
+.rev .who b{display:block;font-size:.95rem}.rev .who small{color:var(--muted)}
+.rev.todo{border-style:dashed;opacity:.75}
+.all-rev{text-align:center;margin-top:40px}
+
+/* social */
+.social-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.soc{border-radius:20px;padding:40px;display:flex;flex-direction:column;gap:14px;border:1px solid var(--line);transition:.3s}
+.soc:hover{transform:translateY(-4px)}
+.soc svg{width:46px;height:46px}
+.soc h3{font-size:1.7rem}
+.soc p{color:var(--muted)}
+.soc.wa{background:linear-gradient(150deg,rgba(37,211,102,.14),var(--card))}
+.soc.ig{background:linear-gradient(150deg,rgba(225,48,108,.16),rgba(252,175,69,.08),var(--card))}
+.soc .go{margin-top:auto;font-weight:500}
+.soc.wa .go{color:var(--wa)}.soc.ig .go{color:#f77737}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:30px}
+.info{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:36px;display:grid;gap:22px;align-content:start}
+.info .row{display:flex;gap:16px;align-items:flex-start}
+.info .row .ic{width:46px;height:46px;flex:none;border-radius:12px;background:rgba(201,165,90,.1);display:grid;place-items:center;color:var(--gold2);font-size:1.2rem}
+.info small{color:var(--muted);display:block}
+.info b{font-size:1.1rem}
+.map{border-radius:20px;overflow:hidden;border:1px solid var(--line);min-height:380px}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(.6) invert(.9) hue-rotate(180deg) contrast(.9)}
+
+/* final cta */
+.final{text-align:center;background:radial-gradient(ellipse at center,rgba(201,165,90,.16),transparent 65%)}
+.final h2{font-size:clamp(2rem,5vw,3.4rem);margin-bottom:16px}
+.final p{color:var(--muted);margin-bottom:34px;font-size:1.1rem}
+
+footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:var(--muted);font-size:.88rem}
+
+/* floating whatsapp */
+.fab{position:fixed;bottom:22px;left:22px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 28px rgba(37,211,102,.45);animation:pulse 2.4s infinite}
+.fab svg{width:32px;height:32px;fill:#fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+/* mobile bar */
+.mbar{display:none}
+
+.reveal{opacity:0;transform:translateY(30px);transition:1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .links{display:none}
+  .about-grid,.contact-grid,.social-grid{grid-template-columns:1fr}
+  .cards,.rev-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  section{padding:70px 0}
+  .about-visual{aspect-ratio:16/11}
+  .fab{display:none}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;inset-inline:0;z-index:60;border-top:1px solid var(--line)}
+  .mbar a{padding:15px;text-align:center;font-weight:700;display:flex;justify-content:center;align-items:center;gap:8px}
+  .mbar a svg{width:20px;height:20px}
+  .mbar .c{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a1408}
+  .mbar .w{background:var(--wa);color:#06290f}
+  footer{padding-bottom:80px}
+  nav .btn{display:none}
+}
+@media (max-width:520px){.steps{grid-template-columns:1fr}.cta-row .btn{width:100%;justify-content:center}}
+</style>
+</head>
+<body>
+
+<!-- ======================================================
+  פרטי העסק – לעדכון במקום אחד:
+  טלפון: 054-722-0876   | וואטסאפ: 972547220876
+  כתובת: ז'בוטינסקי 1, רמת גן
+  אתר: royal-man.com
+  אינסטגרם: לעדכן את הקישור INSTAGRAM_URL (חפשו "INSTAGRAM_URL")
+====================================================== -->
+
+<nav id="nav">
+  <div class="wrap">
+    <a href="#" class="logo"><span class="gold">ROYAL MAN</span><small>רויאל מן</small></a>
+    <div class="links">
+      <a href="#about">אודות</a><a href="#services">קולקציות</a><a href="#process">התהליך</a><a href="#reviews">המלצות</a><a href="#contact">צור קשר</a>
+    </div>
+    <a class="btn btn-gold" href="tel:0547220876">054-722-0876</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow reveal">✦ מעל 20 שנות ניסיון באופנת גברים ✦</span>
+    <h1 class="reveal">ביום הכי חשוב שלך<br><span class="gold">תיראה כמו מלך</span></h1>
+    <p class="lead reveal">רויאל מן – מותג אופנת גברים מוביל. חליפות חתן, חליפות פשתן ואופנת ערב, עם ליווי אישי ומדידה עד שהכול יושב בדיוק.</p>
+    <div class="cta-row reveal">
+      <a class="btn btn-wa" href="https://wa.me/972547220876?text=%D7%94%D7%99%D7%99%20%D7%A8%D7%95%D7%99%D7%90%D7%9C%20%D7%9E%D7%9F%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%9E%D7%93%D7%99%D7%93%D7%94%20%D7%9C%D7%97%D7%9C%D7%99%D7%A4%D7%AA%20%D7%97%D7%AA%D7%9F" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.1 15 3.7 13.5 3.7 12c0-4.6 3.7-8.3 8.3-8.3s8.3 3.7 8.3 8.3-3.7 8.2-8.3 8.2z"/></svg>
+        קביעת מדידה בוואטסאפ
+      </a>
+      <a class="btn btn-ghost" href="#reviews">מה החתנים אומרים</a>
+    </div>
+    <div class="stats reveal">
+      <div class="stat"><b>20+</b><span>שנות ניסיון</span></div>
+      <div class="stat"><b>23</b><span>המלצות במתחתנים למען מתחתנים</span></div>
+      <div class="stat"><b>רמת גן</b><span>ז'בוטינסקי 1</span></div>
+    </div>
+  </div>
+  <a href="#about" class="scroll">גללו למטה ↓</a>
+</header>
+
+<section id="about" class="about">
+  <div class="wrap about-grid">
+    <div class="about-visual reveal">
+      <div class="mono gold">RM</div>
+      <div class="badge"><b>רויאל מן · Royal Man</b><br><span style="color:var(--muted)">חליפות חתן · ז'בוטינסקי 1, רמת גן</span></div>
+    </div>
+    <div class="reveal">
+      <span class="head" style="margin:0;text-align:right"><span class="tag">אודות</span></span>
+      <h2>יותר מחליפה – <span class="gold">חוויה מלכותית</span></h2>
+      <p>רויאל מן הוא מותג אופנת גברים מוביל עם ניסיון של למעלה מ-20 שנה בתחום. בחנות שלנו ברמת גן תמצאו מבחר רחב של חליפות חתן, חליפות פשתן ואופנה לאירועים.</p>
+      <p>אצלנו כל חתן מקבל יחס אישי, באווירה נוחה ואינטימית, וליווי צמוד בבחירה ובמדידה עד שהחליפה יושבת בדיוק.</p>
+      <ul class="checks">
+        <li>מבחר רחב של דגמים, בדים וצבעים</li>
+        <li>ליווי אישי בבחירה ובמדידות</li>
+        <li>מחירים הוגנים</li>
+        <li>אווירה נוחה ואינטימית</li>
+      </ul>
+      <a class="btn btn-gold" href="#contact">לתיאום ביקור בחנות</a>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="tag">הקולקציות</span>
+      <h2>כל מה שהחתן <span class="gold">צריך</span></h2>
+      <p>מהחליפה ועד הפרטים הקטנים. מראה מושלם ליום החתונה ולכל אירוע.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal"><div class="ic">🤵</div><h3>חליפות חתן</h3><p>חליפות קלאסיות ועכשוויות שנבחרו ליום הגדול, במגוון גזרות וצבעים.</p></div>
+      <div class="card reveal"><div class="ic">🌿</div><h3>חליפות פשתן</h3><p>מושלמות לחתונות קיץ, לאירועי חוץ ולחתונות על החוף. קלילות ואלגנטיות.</p></div>
+      <div class="card reveal"><div class="ic">🎩</div><h3>אופנת ערב ואירועים</h3><p>לחתן, לאבות, לאחים ולחברים. מראה אחיד ומרשים לכל המשפחה.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="process" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="head reveal"><span class="tag">איך זה עובד</span><h2>הדרך <span class="gold">לחליפה המושלמת</span></h2></div>
+    <div class="steps">
+      <div class="step reveal"><h3>שולחים הודעה</h3><p>פונים אלינו בוואטסאפ או בטלפון וקובעים מועד.</p></div>
+      <div class="step reveal"><h3>מגיעים לחנות</h3><p>ז'בוטינסקי 1, רמת גן. באווירה רגועה ונעימה.</p></div>
+      <div class="step reveal"><h3>בוחרים ומודדים</h3><p>מקבלים ליווי אישי בבחירת הגזרה, הבד והצבע.</p></div>
+      <div class="step reveal"><h3>מגיעים מוכנים</h3><p>יוצאים מוכנים ליום הגדול, נראים ומרגישים במיטבכם.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="reviews">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="tag">המלצות</span>
+      <h2>מה אומרים <span class="gold">החתנים שלנו</span></h2>
+      <p>חוות דעת שגולשים כתבו באתר "מתחתנים למען מתחתנים"</p>
+      <div class="score"><span class="num">23</span><div><div class="stars">★★★★★</div><small style="color:var(--muted)">המלצות באתר מתחתנים למען מתחתנים</small></div></div>
+    </div>
+
+    <!--
+      להוסיף כאן את ההמלצות האמיתיות מהעמוד, בדיוק כפי שנכתבו.
+      לכל המלצה: להעתיק את הבלוק <div class="rev">...</div>, להחליף את הטקסט, את השם ואת התאריך,
+      ולהסיר את class="todo".
+    -->
+    <div class="rev-grid">
+      <div class="rev todo reveal"><div class="q">"</div><p>[להדביק כאן את טקסט ההמלצה המקורי מהעמוד במתחתנים למען מתחתנים]</p><div class="who"><div class="av">?</div><div><b>[שם הממליץ]</b><small>[תאריך] · מתחתנים למען מתחתנים</small></div></div></div>
+      <div class="rev todo reveal"><div class="q">"</div><p>[להדביק כאן את טקסט ההמלצה המקורי מהעמוד במתחתנים למען מתחתנים]</p><div class="who"><div class="av">?</div><div><b>[שם הממליץ]</b><small>[תאריך] · מתחתנים למען מתחתנים</small></div></div></div>
+      <div class="rev todo reveal"><div class="q">"</div><p>[להדביק כאן את טקסט ההמלצה המקורי מהעמוד במתחתנים למען מתחתנים]</p><div class="who"><div class="av">?</div><div><b>[שם הממליץ]</b><small>[תאריך] · מתחתנים למען מתחתנים</small></div></div></div>
+      <div class="rev todo reveal"><div class="q">"</div><p>[להדביק כאן את טקסט ההמלצה המקורי מהעמוד במתחתנים למען מתחתנים]</p><div class="who"><div class="av">?</div><div><b>[שם הממליץ]</b><small>[תאריך] · מתחתנים למען מתחתנים</small></div></div></div>
+      <div class="rev todo reveal"><div class="q">"</div><p>[להדביק כאן את טקסט ההמלצה המקורי מהעמוד במתחתנים למען מתחתנים]</p><div class="who"><div class="av">?</div><div><b>[שם הממליץ]</b><small>[תאריך] · מתחתנים למען מתחתנים</small></div></div></div>
+      <div class="rev todo reveal"><div class="q">"</div><p>[להדביק כאן את טקסט ההמלצה המקורי מהעמוד במתחתנים למען מתחתנים]</p><div class="who"><div class="av">?</div><div><b>[שם הממליץ]</b><small>[תאריך] · מתחתנים למען מתחתנים</small></div></div></div>
+    </div>
+    <div class="all-rev reveal"><a class="btn btn-ghost" href="https://www.mit4mit.co.il/biz/99080" target="_blank" rel="noopener">לכל ההמלצות במתחתנים למען מתחתנים ←</a></div>
+  </div>
+</section>
+
+<section id="social">
+  <div class="wrap">
+    <div class="head reveal"><span class="tag">דברו איתנו</span><h2>אנחנו <span class="gold">במרחק הודעה</span></h2></div>
+    <div class="social-grid">
+      <a class="soc wa reveal" href="https://wa.me/972547220876" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="#25d366"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.1 15 3.7 13.5 3.7 12c0-4.6 3.7-8.3 8.3-8.3s8.3 3.7 8.3 8.3-3.7 8.2-8.3 8.2z"/></svg>
+        <h3>וואטסאפ</h3>
+        <p>שלחו הודעה וקבעו מדידה. נשמח לענות על כל שאלה.</p>
+        <span class="go">054-722-0876 · לשליחת הודעה ←</span>
+      </a>
+      <a class="soc ig reveal" href="INSTAGRAM_URL" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#fcaf45"/><stop offset=".5" stop-color="#e1306c"/><stop offset="1" stop-color="#833ab4"/></linearGradient></defs><path fill="url(#ig)" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z"/></svg>
+        <h3>אינסטגרם</h3>
+        <p>הקולקציות החדשות, חתנים מרוצים והשראה ליום הגדול.</p>
+        <span class="go">עקבו אחרינו ←</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="head reveal"><span class="tag">צור קשר</span><h2>בואו <span class="gold">לבקר אותנו</span></h2></div>
+    <div class="contact-grid">
+      <div class="info reveal">
+        <div class="row"><div class="ic">📍</div><div><small>כתובת</small><b>ז'בוטינסקי 1, רמת גן</b></div></div>
+        <div class="row"><div class="ic">📞</div><div><small>טלפון</small><b><a href="tel:0547220876">054-722-0876</a></b></div></div>
+        <div class="row"><div class="ic">💬</div><div><small>וואטסאפ</small><b><a href="https://wa.me/972547220876" target="_blank" rel="noopener">שליחת הודעה</a></b></div></div>
+        <div class="row"><div class="ic">🌐</div><div><small>אתר</small><b><a href="https://royal-man.com" target="_blank" rel="noopener">royal-man.com</a></b></div></div>
+        <div class="cta-row" style="justify-content:flex-start">
+          <a class="btn btn-gold" href="tel:0547220876">חייגו עכשיו</a>
+          <a class="btn btn-ghost" href="https://waze.com/ul?q=%D7%96%27%D7%91%D7%95%D7%98%D7%99%D7%A0%D7%A1%D7%A7%D7%99%201%20%D7%A8%D7%9E%D7%AA%20%D7%92%D7%9F&navigate=yes" target="_blank" rel="noopener">ניווט ב-Waze</a>
+        </div>
+      </div>
+      <div class="map reveal">
+        <iframe loading="lazy" title="מפה" src="https://www.google.com/maps?q=%D7%96%27%D7%91%D7%95%D7%98%D7%99%D7%A0%D7%A1%D7%A7%D7%99%201%20%D7%A8%D7%9E%D7%AA%20%D7%92%D7%9F&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap reveal">
+    <h2>החתונה מתקרבת?<br><span class="gold">בואו נמצא לך את החליפה</span></h2>
+    <p>שלחו הודעה עכשיו וקבעו מדידה ברויאל מן.</p>
+    <div class="cta-row">
+      <a class="btn btn-wa" href="https://wa.me/972547220876" target="_blank" rel="noopener">וואטסאפ</a>
+      <a class="btn btn-gold" href="tel:0547220876">054-722-0876</a>
+    </div>
+  </div>
+</section>
+
+<footer>© רויאל מן · Royal Man · ז'בוטינסקי 1, רמת גן · 054-722-0876</footer>
+
+<a class="fab" href="https://wa.me/972547220876" target="_blank" rel="noopener" aria-label="וואטסאפ">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+</a>
+<div class="mbar">
+  <a class="c" href="tel:0547220876">📞 חייגו</a>
+  <a class="w" href="https://wa.me/972547220876" target="_blank" rel="noopener">💬 וואטסאפ</a>
+</div>
+
+<script>
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
