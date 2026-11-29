@@ -248,9 +248,10 @@ img.circ{position:absolute!important;left:9%;top:50%;width:82%!important;height:
 .consent{display:flex;gap:10px;font-size:.85rem;color:var(--muted);margin:8px 0 22px;line-height:1.5}
 .consent input{margin-top:4px;accent-color:var(--rose-deep)}
 .c-form .btn{width:100%;justify-content:center}
-.map{margin-top:28px;box-shadow:none;border-radius:var(--radius);overflow:hidden;height:340px;border:1px solid var(--line)}
-.map iframe{width:100%;height:100%;border:0;filter:grayscale(.6) sepia(.15)}
 
+.nav-btns{display:flex;gap:8px;margin-top:10px}
+.nav-btns a{font-size:.85rem;font-weight:600;padding:7px 16px;border-radius:999px;background:#fff;color:var(--ink);transition:.3s}
+.nav-btns a:hover{background:var(--ink);color:#fff}
 /* footer */
 footer{background:#221e1c;color:rgba(255,255,255,.65);padding:80px 0 30px;font-size:.95rem}
 .f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.08)}
@@ -558,7 +559,7 @@ footer a:hover{color:var(--blush)}
       <ul class="c-list">
         <li><span class="ic"><svg><use href="#i-phone"/></svg></span><div><small>טלפון</small><b><a href="tel:0548682445" dir="ltr">054-868-2445</a></b></div></li>
         <li><span class="ic"><svg><use href="#i-wa"/></svg></span><div><small>וואטסאפ</small><b><a href="https://wa.me/972548682445" target="_blank" rel="noopener">שליחת הודעה מהירה</a></b></div></li>
-        <li><span class="ic"><svg><use href="#i-pin"/></svg></span><div><small>כתובת הקליניקה</small><b>מנחם בגין 156, קומה 27, תל אביב</b></div></li>
+        <li><span class="ic"><svg><use href="#i-pin"/></svg></span><div><small>כתובת הקליניקה</small><b>מנחם בגין 156, קומה 27, תל אביב</b><span class="nav-btns"><a href="https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A0%D7%97%D7%9D%20%D7%91%D7%92%D7%99%D7%9F%20156%20%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91" target="_blank" rel="noopener">Google Maps</a><a href="https://waze.com/ul?q=%D7%9E%D7%A0%D7%97%D7%9D%20%D7%91%D7%92%D7%99%D7%9F%20156%20%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91&navigate=yes" target="_blank" rel="noopener">Waze</a></span></div></li>
         <li><span class="ic"><svg><use href="#i-mail"/></svg></span><div><small>אימייל</small><b><a href="mailto:dryonatanleemorclinic@gmail.com">dryonatanleemorclinic@gmail.com</a></b></div></li>
       </ul>
       <div class="socials">
@@ -584,7 +585,6 @@ footer a:hover{color:var(--blush)}
       <button class="btn btn-dark" type="submit">שליחה ותיאום ייעוץ <svg><use href="#i-arrow"/></svg></button>
     </form>
   </div>
-  <div class="wrap"><div class="map"><iframe title="מפת הגעה לקליניקה" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%D7%9E%D7%A0%D7%97%D7%9D+%D7%91%D7%92%D7%99%D7%9F+156+%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91&output=embed"></iframe></div></div>
 </section>
 </main>
 
